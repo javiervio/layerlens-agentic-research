@@ -1,4 +1,4 @@
-# Competitor / team harvest 2026-W48 (fetched 2026-11-23)
+# Competitor / team harvest 2026-W49 (fetched 2026-11-30)
 
 Recent posts from competitor and reference-team blogs, pulled from their RSS/Atom feeds by a GitHub Actions runner (the cloud research sandbox cannot reach these directly). Read this alongside inbox/arxiv/. Sources with no feed are listed so you cover them via WebSearch and log the gap honestly.
 
@@ -24,6 +24,10 @@ Recent posts from competitor and reference-team blogs, pulled from their RSS/Ato
 ## Braintrust
 Source: https://www.braintrust.dev/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://www.braintrust.dev/blog
 
+### Build better agents with Patterns
+- date: 2026-11-23
+- link: https://www.braintrust.dev/blog/patterns
+
 ### Manage Braintrust with Terraform
 - date: 2026-11-10
 - link: https://www.braintrust.dev/blog/terraform
@@ -44,10 +48,6 @@ Source: https://www.braintrust.dev/sitemap.xml (sitemap fallback; titles fetched
 - date: 2026-10-08
 - link: https://www.braintrust.dev/blog/application-logs
 
-### Optimizing coding agent usage and costs
-- date: 2026-10-07
-- link: https://www.braintrust.dev/blog/coding-agent-insights
-
 ## Arize
 Source: https://arize.com/blog/feed/ | Home: https://arize.com/blog/
 
@@ -59,7 +59,7 @@ Eval cost is mostly a design choice, not a fixed tax. This post has eight ways t
 The post 8 ways to reduce the cost of evals appeared first on Arize AI.
 ### Alyx gets better at doing things
 - date: Fri, 20 Nov 2026
-- link: https://arize.com/blog/alyx-gets-better-at-doing-thingss/
+- link: https://arize.com/blog/alyx-gets-better-at-doing-things
 
 Investigate Signal issues, configure Managed Agents, create Decision Judges, and build dashboards with natural language.
 The post Alyx gets better at doing things appeared first on Arize AI.
@@ -90,6 +90,11 @@ The post I put a ghost in Claude Code. Then I evaluated it. appeared first on Ar
 ## E2B
 Source: https://e2b.dev/rss.xml | Home: https://e2b.dev/blog
 
+### How to Run AI-Generated Code Safely in an AI Agent Sandbox
+- date: Mon, 23 Nov 2026
+- link: https://e2b.dev/resources/run-ai-generated-code-safely
+
+Run AI-generated code safely in an AI agent sandbox. E2B gives each session its own microVM and kernel, no secrets, allowlisted egress, and a timeout.
 ### How Artificial Analysis Puts Frontier Models to the Test with E2B
 - date: Tue, 10 Nov 2026
 - link: https://e2b.dev/customers/artificial-analysis
@@ -115,11 +120,6 @@ Claude agents work E2B's backlog inside E2B sandboxes: an architect writes the w
 - link: https://e2b.dev/customers/niteshift
 
 How Niteshift runs Claude Code, Codex, and other coding agents on E2B's agentic infrastructure, with full Docker dev environments and live previews that resume from memory snapshots in seconds.
-### Sandboxes are dead
-- date: Fri, 16 Oct 2026
-- link: https://e2b.dev/resources/sandboxes-are-dead
-
-From code snippets to entire computers, agents have outgrown the sandbox. E2B's next chapter is an agent-driven private cloud that adapts to every task.
 ## Browserbase
 Source: https://www.browserbase.com/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://www.browserbase.com/blog
 
@@ -243,38 +243,50 @@ The post How to Trace and Evaluate a Google ADK Agent with Opik appeared first o
 ## Databricks
 Source: https://www.databricks.com/rss.xml | Home: https://www.databricks.com/blog
 
-### Interactive Databricks Reference Architectures Across 70 Industries
-- date: Fri, 20 Nov 2026
-- link: https://www.databricks.com/blog/interactive-databricks-reference-architectures-across-70-industries
+### Retention, context, trust: turning observability data into business impact
+- date: Mon, 30 Nov 2026
+- link: https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact
 
-Why we built itMost Databricks architecture talks used to start with the same slide: ingestion on the left...
-### Why PostgreSQL 19 shipped late
-- date: Thu, 19 Nov 2026
-- link: https://www.databricks.com/blog/why-postgresql-19-shipped-late
+It's 2:00 AM and your checkout service is giving errors. Your observability tool...
+### Rethinking read replicas for the lakebase architecture
+- date: Thu, 26 Nov 2026
+- link: https://www.databricks.com/blog/rethinking-read-replicas-lakebase-architecture
 
-PostgreSQL 19 is now&nbsp;generally available, and there are some really cool things in...
-### Genie ZeroOps, now in public beta: An autonomous agent that fixes data pipelines, with lessons from 80,000 customer issues
-- date: Thu, 19 Nov 2026
-- link: https://www.databricks.com/blog/genie-zeroops-now-public-beta-autonomous-agent-fixes-data-pipelines-lessons-80000-customer
+The idea behind read replicas makes sense: when your app gets busy, you add a couple...
+### Data Modeling Best Practices for an Agentic CDP, Part 1: The Data Foundation
+- date: Tue, 24 Nov 2026
+- link: https://www.databricks.com/blog/agentic-cdp-data-modeling-data-foundation
 
-In June we introduced Genie ZeroOps, an autonomous agent that detects, investigates,...
-### Genie One Accuracy: Why Curated Agents Need Governed Context
-- date: Thu, 19 Nov 2026
-- link: https://www.databricks.com/blog/genie-one-accuracy-why-curated-agents-need-governed-context
+A customer saved a jacket to their wishlist on your site 9 days ago. This morning...
+### Sharing catalog metadata across data platforms, engines, and agents
+- date: Tue, 24 Nov 2026
+- link: https://www.databricks.com/blog/sharing-catalog-metadata-across-data-platforms-engines-and-agents
 
-Ask Finance and Underwriting whether the loss ratio improved from 2024 to 2025, and...
-### Four AI Architecture Patterns for Regulated Industries
-- date: Thu, 19 Nov 2026
-- link: https://www.databricks.com/blog/ai-architecture-patterns-regulated-industries
+We’re excited to announce support for catalog labels – a new capability in the Apache...
+### What 5,400 Malicious npm Packages Reveal about Software Supply Chain Risk in 2026
+- date: Mon, 23 Nov 2026
+- link: https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026
 
-Enterprise AI cannot replace every deterministic control. These four patterns help...
-### How partners use Genie's free tier on Azure Databricks
-- date: Thu, 19 Nov 2026
-- link: https://www.databricks.com/blog/how-partners-use-genies-free-tier-azure-databricks
+Executive summaryThis report is the first of a series of blogs analyzing the supply chain threat landscape...
+### Announcing General Availability of native Lakebase Postgres sink for Spark Structured Streaming
+- date: Mon, 23 Nov 2026
+- link: https://www.databricks.com/blog/announcing-general-availability-native-lakebase-postgres-sink-spark-structured-streaming
 
-Every Azure Databricks user gets $10 of free Genie usage each month, usage that many...
+Low-latency use cases like fraud detection, live personalization, and real-time feature...
 ## Patronus AI
 Source: https://www.patronus.ai/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://www.patronus.ai/blog
+
+### GlobeBench: A Benchmark for Text-Based World Models
+- date: 2026-11-24
+- link: https://www.patronus.ai/blog/globebench
+
+### Steering Reward Hacking in GLM and DeepSeek
+- date: 2026-11-24
+- link: https://www.patronus.ai/blog/steering-reward-hacking
+
+### Few Word Do Trick: Open Models Cut the Filler
+- date: 2026-11-21
+- link: https://www.patronus.ai/blog/few-word-do-trick
 
 ### Investigating What Open Models Knew When They Answered Questions Incorrectly
 - date: 2026-11-18
@@ -284,21 +296,9 @@ Source: https://www.patronus.ai/sitemap.xml (sitemap fallback; titles fetched pe
 - date: 2026-11-13
 - link: https://www.patronus.ai/blog/right-expert-for-ai
 
-### Few Word Do Trick: Open Models Cut the Filler
-- date: 2026-11-11
-- link: https://www.patronus.ai/blog/few-word-do-trick
-
-### GlobeBench: A Benchmark for Text-Based World Models
-- date: 2026-11-11
-- link: https://www.patronus.ai/blog/globebench
-
 ### FigmaTrace: A Training Dataset for Figma Design Workflows
 - date: 2026-11-09
 - link: https://www.patronus.ai/blog/figmatrace-a-comprehensive-training-dataset-for-figma-design-workflows
-
-### Getting GLM-5.2 NVFP4 Post-Training Off the Ground
-- date: 2026-11-09
-- link: https://www.patronus.ai/blog/getting-glm-5-2-nvfp4-post-training-off-the-ground
 
 ## Humanloop
 Source: https://humanloop.com/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://humanloop.com/blog
@@ -330,59 +330,63 @@ Source: https://humanloop.com/sitemap.xml (sitemap fallback; titles fetched per 
 ## Confident AI (DeepEval)
 Source: https://www.confident-ai.com/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://www.confident-ai.com/blog
 
-### Product Changelogs, November 20, 2026
-- date: 2026-11-20
-- link: https://www.confident-ai.com/docs/changelog/2026/11/20
+### Human-in-the-Loop Workflows for AI Agent Evaluation: Complete Guide
+- date: 2026-11-29
+- link: https://www.confident-ai.com/blog/human-in-the-loop-ai-agent-evaluation
 
-### Product Changelogs, November 13, 2026
-- date: 2026-11-13
-- link: https://www.confident-ai.com/docs/changelog/2026/11/13
+### Product Changelogs, November 27, 2026
+- date: 2026-11-27
+- link: https://www.confident-ai.com/docs/changelog/2026/11/27
 
-### Product Changelogs, November 6, 2026
-- date: 2026-11-07
-- link: https://www.confident-ai.com/docs/changelog/2026/11/6
+### How I raised Confident AI&#x27;s $2.2M seed round in 5 days
+- date: 2026-11-25
+- link: https://www.confident-ai.com/blog/how-i-closed-confident-ais-2-2m-seed-round-in-5-days
 
-### Product Changelogs, October 30, 2026
-- date: 2026-10-31
-- link: https://www.confident-ai.com/docs/changelog/2026/10/30
+### LLM Guardrails for Data Leakage, Prompt Injection, and More
+- date: 2026-11-25
+- link: https://www.confident-ai.com/blog/llm-guardrails-the-ultimate-guide-to-safeguard-llm-systems
 
-### Introducing Confident Voice
-- date: 2026-10-29
-- link: https://www.confident-ai.com/blog/introducing-confident-voice
+### OWASP Top 10 2025 for LLM Applications: What’s new? Risks, and Mitigation Techniques
+- date: 2026-11-25
+- link: https://www.confident-ai.com/blog/owasp-top-10-2025-for-llm-applications-risks-and-mitigation-techniques
 
-### Introducing Confident Monitor
-- date: 2026-10-29
-- link: https://www.confident-ai.com/blog/introducing-confident-ai-monitor
+### The Comprehensive LLM Safety Guide: Navigate AI regulations and Best Practices for LLM Safety
+- date: 2026-11-25
+- link: https://www.confident-ai.com/blog/the-comprehensive-llm-safety-guide-navigate-ai-regulations-and-best-practices-for-llm-safety
 
 ## Langfuse
 Source: https://langfuse.com/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://langfuse.com/blog
 
-### Comfortable with being uncomfortable
-- date: 2026-11-20
-- link: https://langfuse.com/blog/2026-11-19-comfortable-with-being-uncomfortable
+### Connect Amazon Bedrock to the AI Gateway with an IAM role
+- date: 2026-11-30
+- link: https://langfuse.com/changelog/2026-11-30-ai-gateway-bedrock-iam-role
 
-### Redesigned trace view
-- date: 2026-11-20
-- link: https://langfuse.com/changelog/2026-11-20-redesigned-trace-view
+### Use decision models as AI Gateway guardrails
+- date: 2026-11-30
+- link: https://langfuse.com/changelog/2026-11-30-ai-gateway-decision-model-guardrails
 
-### Steal our eval setup for chat agents
-- date: 2026-11-19
-- link: https://langfuse.com/blog/2026-07-16-steal-our-eval-setup
+### Screen AI Gateway traffic with OpenAI Moderation and Lakera Guard
+- date: 2026-11-30
+- link: https://langfuse.com/changelog/2026-11-30-ai-gateway-openai-moderation-lakera-guard
 
-### Catching conversation signals in Langfuse
-- date: 2026-11-19
-- link: https://langfuse.com/blog/2026-09-23-catching-conversation-signals-in-langfuse
+### Build a simple &quot;software factory&quot; loop for your agent
+- date: 2026-11-27
+- link: https://langfuse.com/blog/2026-11-24-simplest-software-factory-loop
 
-### Evaluating proactive agents
-- date: 2026-11-19
-- link: https://langfuse.com/blog/2026-11-19-evaluating-proactive-agents
+### Skill Management in Langfuse
+- date: 2026-11-27
+- link: https://langfuse.com/changelog/2026-11-03-skill-management
 
-### Read-access audit logs
-- date: 2026-11-19
-- link: https://langfuse.com/changelog/2026-11-17-read-access-audit-logs
+### Block and redact PII and secrets with AI Gateway guardrails
+- date: 2026-11-27
+- link: https://langfuse.com/changelog/2026-11-27-ai-gateway-guardrails
 
 ## Daytona
 Source: https://www.daytona.io/rss.xml | Home: https://www.daytona.io/blog
+
+### How Close Are We to Recursive Self-Improving AI?
+- date: Thu, 26 Nov 2026
+- link: https://www.daytona.io/dotfiles/how-close-are-we-to-recursive-self-improving-ai
 
 ### One Reward, Three OSes: Building Cross-OS RL
 - date: Wed, 18 Nov 2026
@@ -403,10 +407,6 @@ Source: https://www.daytona.io/rss.xml | Home: https://www.daytona.io/blog
 ### Daytona2: Agent Infrastructure Requires More Than Kubernetes
 - date: Thu, 29 Oct 2026
 - link: https://www.daytona.io/dotfiles/daytona2-agent-infrastructure-requires-more-than-kubernetes
-
-### Daytona Raises $60M Series B to Build the Agent Cloud
-- date: Tue, 20 Oct 2026
-- link: https://www.daytona.io/dotfiles/daytona-raises-60m-series-b-to-build-the-agent-cloud
 
 ## Runloop
 Source: https://www.runloop.ai/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://www.runloop.ai/blog
