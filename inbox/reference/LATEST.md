@@ -1,4 +1,4 @@
-# Reference-sources harvest 2026-W48 (fetched 2026-11-23)
+# Reference-sources harvest 2026-W49 (fetched 2026-11-30)
 
 Recent posts from frontier-lab blogs and high-signal analysts, pulled from their feeds/sitemaps by a GitHub Actions runner (the cloud research sandbox cannot reach most of these directly). Read alongside inbox/arxiv/ and inbox/competitors/. Curated for signal, not volume; sources with no feed are listed for WebSearch coverage.
 
@@ -18,39 +18,48 @@ Recent posts from frontier-lab blogs and high-signal analysts, pulled from their
 ## OpenAI
 Source: https://openai.com/blog/rss.xml | Home: https://openai.com/news/
 
-### Perplexity and Intelligence
-- date: Sun, 22 Nov 2026
-- link: https://openai.com/index/perplexity-and-intelligence
+### GPT-6 models demonstrate intrinsic protein-design capabilities
+- date: Tue, 24 Nov 2026
+- link: https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
 
-How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.
-### Combatting adversarial distillation
-- date: Fri, 20 Nov 2026
-- link: https://openai.com/index/combatting-adversarial-distillation
+GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.
+### Searching for distant planets with Astra
+- date: Tue, 24 Nov 2026
+- link: https://openai.com/index/searching-for-distant-planets-with-astra
 
-OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.
-### Hebbia sees improvements in financial research with GPT-6 Astra
-- date: Fri, 20 Nov 2026
-- link: https://openai.com/business/customer-stories/hebbia
+See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.
+### How Intentful uses dots to make more time for growth
+- date: Tue, 24 Nov 2026
+- link: https://openai.com/business/customer-stories/intentful-dots
 
-Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.
-### Can AI help scientists identify promising drug candidates?
-- date: Fri, 20 Nov 2026
-- link: https://openai.com/index/introducing-medchembench
+Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.
+### How iFood scales coding agents across 15,000 repositories
+- date: Tue, 24 Nov 2026
+- link: https://openai.com/business/customer-stories/ifood
 
-MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.
-### How OpenAI’s Performance Factory keeps ChatGPT fast
-- date: Thu, 19 Nov 2026
-- link: https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast
+### Clay helps sales teams win with Codex and ChatGPT
+- date: Tue, 24 Nov 2026
+- link: https://openai.com/business/customer-stories/clay-plugins-openai
 
-Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.
-### Deploying Daybreak Red
-- date: Thu, 19 Nov 2026
-- link: https://openai.com/business/learn/deploying-daybreak-red
+ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.
+### OpenAI and Cisco introduce Shirudo
+- date: Mon, 23 Nov 2026
+- link: https://openai.com/index/introducing-shirudo
 
-Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.
+OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.
 ## Google DeepMind
 Source: https://deepmind.google/blog/rss.xml | Home: https://deepmind.google/discover/blog/
 
+### From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity
+- date: Tue, 24 Nov 2026
+- link: https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/
+
+Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.
+### Finding faster quantum algorithms with agents and formal verification
+- date: Mon, 23 Nov 2026
+- link: https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
+
+Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.
 ### Introducing Gemini 4 Neon
 - date: Wed, 18 Nov 2026
 - link: https://deepmind.google/blog/introducing-gemini-4-neon/
@@ -68,18 +77,19 @@ Source: https://deepmind.google/blog/rss.xml | Home: https://deepmind.google/dis
 - link: https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/
 
 Predicting how DNA sequences and their variations impact specific human cell types and disease.
-### Gemini 4 Carbon is now available
-- date: Tue, 10 Nov 2026
-- link: https://deepmind.google/blog/gemini-4-carbon-is-now-available/
-
-### Introducing AlphaProof Code: a breakthrough in verifying complex software at depth
-- date: Tue, 10 Nov 2026
-- link: https://deepmind.google/blog/introducing-alphaproof-code/
-
-AlphaProof Code agents wrote three  million lines of proofs in Lean to verify Signal’s core encryption.
 ## Google Research
 Source: https://research.google/blog/rss/ | Home: https://research.google/blog/
 
+### Verifiable Social Reasoning for LLM Assistants
+- date: Wed, 25 Nov 2026
+- link: https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/
+
+Generative AI
+### Supercharging transformer residual connections
+- date: Mon, 23 Nov 2026
+- link: https://research.google/blog/supercharging-transformer-residual-connections/
+
+Algorithms & Theory
 ### How Google Duplex evolved to also call businesses for you in Gemini
 - date: Fri, 20 Nov 2026
 - link: https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/
@@ -98,16 +108,6 @@ Education Innovation
 ### Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching
 - date: Wed, 11 Nov 2026
 - link: https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/
-
-Health & Bioscience
-### Exploring the world's languages with Language Explorer
-- date: Mon, 09 Nov 2026
-- link: https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/
-
-Natural Language Processing
-### Detecting signs of hypertension using wearable sensors
-- date: Thu, 05 Nov 2026
-- link: https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/
 
 Health & Bioscience
 ## Microsoft Research
@@ -152,60 +152,65 @@ The post Learn the rules: The hacker mindset appeared first on Microsoft Researc
 ## Hugging Face
 Source: https://huggingface.co/blog/feed.xml | Home: https://huggingface.co/blog
 
-### How to build and maintain an agentic evaluation
-- date: Mon, 23 Nov 2026
-- link: https://huggingface.co/blog/agentic-evals
+### Introducing Olmicro: Small, efficient hybrid models built in the open
+- date: Mon, 30 Nov 2026
+- link: https://huggingface.co/blog/allenai/olmicro
 
-### Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup
-- date: Fri, 20 Nov 2026
-- link: https://huggingface.co/blog/inkling2mini
+### Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion
+- date: Mon, 30 Nov 2026
+- link: https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models
 
-### Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost
-- date: Fri, 20 Nov 2026
-- link: https://huggingface.co/blog/harness-adapters-at-scale
+### AutoFA: Towards Targeted AI Improvement
+- date: Mon, 30 Nov 2026
+- link: https://huggingface.co/blog/nvidia/autofa
 
-### DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency
-- date: Wed, 18 Nov 2026
-- link: https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin
+### Edge AI in wonderland
+- date: Mon, 30 Nov 2026
+- link: https://huggingface.co/blog/Arm/edge-ai-in-wonderland
 
-### Why your fine-tuning job takes longer than the FLOPs say
-- date: Wed, 18 Nov 2026
-- link: https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time
+### Taking Trainium3 to the Track: Generating Videos with LTX-2.5
+- date: Fri, 27 Nov 2026
+- link: https://huggingface.co/blog/video-trainium3
 
-### Time-Series Models in the Streamhouse: A New Frontier and Use Cases
-- date: Wed, 18 Nov 2026
-- link: https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse
+### Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon
+- date: Thu, 26 Nov 2026
+- link: https://huggingface.co/blog/ggml-org/llamacpp-amd-bench
 
 ## Anthropic
 Source: https://www.anthropic.com/sitemap.xml (sitemap fallback) | Home: https://www.anthropic.com/news
 
-### Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement
-- date: 2026-11-20
-- link: https://www.anthropic.com/news/ipo-close
+### Finding and fixing an 18-year-old vulnerability in server firmware
+- date: 2026-11-30
+- link: https://www.anthropic.com/research/server-firmware-vulnerability
 
-### LLMs are making formal software verification feasible at a much larger scale
-- date: 2026-11-20
-- link: https://www.anthropic.com/research/formal-verification
+### Working with AI
+- date: 2026-11-30
+- link: https://www.anthropic.com/research/working-with-ai
 
-### Focus areas for The Anthropic Institute
-- date: 2026-11-18
-- link: https://www.anthropic.com/news/anthropic-institute-agenda
+### Writing effective tools for AI agents
+- date: 2026-11-29
+- link: https://www.anthropic.com/research/writing-tools-for-agents
 
-### Anthropic prices initial public offering
-- date: 2026-11-18
-- link: https://www.anthropic.com/news/anthropic-prices-initial-public-offering
+### Migrating our Messages API to Rust
+- date: 2026-11-25
+- link: https://www.anthropic.com/research/migrating-api-to-rust
 
-### Expanding the Cyber Verification Program
-- date: 2026-11-18
-- link: https://www.anthropic.com/news/cyber-verification-program
+### Alignment
+- date: 2026-11-24
+- link: https://www.anthropic.com/research/team/alignment
 
-### What 81,000 people told us about AI economics
-- date: 2026-11-18
-- link: https://www.anthropic.com/research/81k-economics
+### Interpretability
+- date: 2026-11-24
+- link: https://www.anthropic.com/research/team/interpretability
 
 ## Interconnects (Nathan Lambert)
 Source: https://www.interconnects.ai/feed | Home: https://www.interconnects.ai/
 
+### My recent talks on the state of post-training & open models
+- date: Mon, 30 Nov 2026
+- link: https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post
+
+Some things I&#8217;ve spent a lot of time on in the last few months.
 ### Open-source AI without Jensen
 - date: Sat, 14 Nov 2026
 - link: https://www.interconnects.ai/p/open-source-ai-without-jensen
@@ -231,93 +236,98 @@ A sort of review of the benchmarking industry and what's missing.
 - link: https://www.interconnects.ai/p/podcast-kimi-k31-pro-the-new-cyber
 
 #20
-### Latest open artifacts (#25): DeepSeek V4.1 Flash 1017, American-made models, and new regulatory controls in the US & China
-- date: Tue, 20 Oct 2026
-- link: https://www.interconnects.ai/p/latest-open-artifacts-25-deepseek
-
-Western open models strike back
 ## Simon Willison
 Source: https://simonwillison.net/atom/everything/ | Home: https://simonwillison.net/
 
-### Select Styling Specimens
-- date: 2026-11-22
-- link: https://simonwillison.net/2026/Nov/22/select-styling/
+### Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison
+- date: 2026-11-29
+- link: https://simonwillison.net/2026/Nov/29/lennys-podcast/
 
-Tool: Select Styling Specimens
-        I got frustrated at how HTML &lt;select&gt; boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome:
+Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison
+I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.
+At one point Lenny asked me if I think we will continue to need experienced engineers, and I said:
 
-So I had Claude Fable 5.2 build me this page showing all of the ways they can be styled:
+There are so many skills here around un
+### sqlite-utils 4.2.2
+- date: 2026-11-29
+- link: https://simonwillison.net/2026/Nov/29/sqlite-utils/
 
-Build an HTML page that shows all of the ways a select box can be styled, I plan to take screenshots in every desktop and mobile browser
+Release: sqlite-utils 4.2.2
+        A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.
+    
+    
+        Tags: sqlite-utils, sqlite
+### Code-driven AI illustrations are more useful than images from dedicated image models
+- date: 2026-11-28
+- link: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
 
-After some experimentation I've decided my favorite CSS for select boxes is this:
-select {
-### Muru
-- date: 2026-11-21
-- link: https://simonwillison.net/2026/Nov/21/muru/
+An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative "design" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them withou
+### datasette-charts-pie 0.1a0
+- date: 2026-11-28
+- link: https://simonwillison.net/2026/Nov/28/datasette-charts-pie/
 
-Muru
-Graham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since.
-Muru is his new, AI-assisted Rust server that aims to provide the best possible tools for running ASGI and WSGI Python apps both in development and production.
-As he did with wrapture, he's been publishing an extraordinarily detailed account of the project as he works on it - as part of his development process.
-Here's everything he's published 
-### Quoting Ravi Vakil
-- date: 2026-11-20
-- link: https://simonwillison.net/2026/Nov/20/ravi-vakil/
+Release: datasette-charts-pie 0.1a0
+        I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!
 
-Alessandro Masullo has a proposed proof of [Generalized Riemann Hypothesis], and Brian Conrad has been looking closely at it for months and gave extensive feedback which is being incorporated, and it is so far looking good. It is all human, with no AI. The hope was to bring Alessandro to Stanford for a year to polish the writing and then announce it after running it by enough people. Now it seems best to put out the current draft.
-&mdash; Ravi Vakil, Hurried Announcement: Alessandro Masullo GRH
+  
+  
+  
+  
 
-### Quoting Levent Alpöge
-- date: 2026-11-20
-- link: https://simonwillison.net/2026/Nov/20/levent-alpoge/
 
-I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis. In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with more time, the Extended Riemann Hypothesis too. Claude and I have also formalized the arguments without assumptions. It is natural to feel that this is an end, in my case a loss of a principal guiding light, but what I saw during the course of progress so amazed me that I believe it is one 
-### llm-gemini 0.38.1
-- date: 2026-11-20
-- link: https://simonwillison.net/2026/Nov/20/llm-gemini/
+Here are live demos (in Datasette Lite) of Pie, Donut, Sunburst, Rose.
+    
+    
+        Tags: datasette-charts, datasette, visualization
+### datasette-charts 0.5a0
+- date: 2026-11-28
+- link: https://simonwillison.net/2026/Nov/28/datasette-charts/
 
-Release: llm-gemini 0.38.1
-        Gemini 4 Carbon only supports low, medium and high reasoning levels - but Gemini 4 Hydrogen and Gemini 4 Neon both have an extra xhigh level.
-I missed that when I added those models to the llm-gemini plugin, which is now fixed in this dot release.
-The xhigh setting for Hydrogen makes a significant difference. I updated my Gemini 4 comparison grid - note how Hydrogen at high used 5,311 output tokens and cost 3.99 cents, but the same model at xhigh used 31,477 ou
-### Token fraud is here and it’s BAD (YouTube)
-- date: 2026-11-20
-- link: https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/
+Release: datasette-charts 0.5a0
+        After some extensive prototyping, I added three new chart types to Datasette Charts:
 
-Token fraud is here and it’s BAD (YouTube)
-Claire Vo runs ChatPRD, an AI platform that helps product managers "turn an idea into a spec". The product has been live since the GPT-4 era, and Claire has been building it in public for much of that time.
-In this YouTube video (see also the accompanying Twitter post) Claire describes the flood of token fraud she has seen from groups abusing the product's free trial, sometimes just to get free AI usage but often to resell tokens or run other commercial
+Calendar heatmaps, where density of dates over a year is represented as a heatmap calendar.
+Box plots, capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values.
+Active over time, which detects start/end date pairs and uses them to determine how many records were active during different time periods.
+
+Here's a calendar hea
+### datasette-charts 0.4a0
+- date: 2026-11-27
+- link: https://simonwillison.net/2026/Nov/27/datasette-charts/
+
+Release: datasette-charts 0.4a0
+        The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic.
+I've also added a website for the plugin, at charts.datas
 ## Latent Space
 Source: https://www.latent.space/feed | Home: https://www.latent.space/
 
-### [AINews] Riemann Hypothesis proved...twice independently
-- date: Sat, 21 Nov 2026
-- link: https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/
+### How Canva Competes in the AI Era: Models, Evals & MCP
+- date: Mon, 30 Nov 2026
+- link: https://latent.space/p/canva/
 
-November 20 2026 —
-### The War Against Slop and an Emerging Weapon to Fight it: Formal Verification
-- date: Fri, 20 Nov 2026
-- link: https://latent.space/p/formal-verification/
+We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.
+### [AINews] Inside the exploding Coding Data Market
+- date: Sat, 28 Nov 2026
+- link: https://latent.space/p/ainews-inside-the-exploding-coding-data-market/
 
-Proving software correct with math has traditionally required specialist work. Now AI and Lean are helping automate the process.
-### [AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T
-- date: Fri, 20 Nov 2026
-- link: https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/
+November 27, 2026 — How frontier labs buy training data.
+### Inside the AI Training Data Market — Gabe Greenberg, G2i
+- date: Fri, 27 Nov 2026
+- link: https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/
 
-November 19, 2026 — ANT went from $83 at pricing to $111.50 at the open and $97.17 at the close. Plus, Google opens Genie 4 to developers.
-### Scaling Linear’s GTM to $100M ARR — Cristina Cordova, COO
-- date: Thu, 19 Nov 2026
-- link: https://latent.space/p/linear-scaling/
+A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger...
+### How Clay Builds GTM Agents — Jeff Barg, Head of AI
+- date: Thu, 26 Nov 2026
+- link: https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/
 
->50% of tickets written by agents, the AI budgets behind $100M-in-months ARR, and selling without SDRs or FDEs
-### [AINews] Gemini 4 Neon: GDM's Opus/Sol Contender
-- date: Thu, 19 Nov 2026
-- link: https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender/
+How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent
+### The Revolution vs The Renaissance — Thariq Shihipar, OpenAI
+- date: Wed, 25 Nov 2026
+- link: https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/
 
-November 18, 2026 — Google’s middle tier scores 61 on the Intelligence Index. Plus, Anthropic prices its IPO at $83.
-### [AINews] GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse
-- date: Wed, 18 Nov 2026
-- link: https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/
+AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In his fighting game, he edits the size of a rock in t...
+### [AINews] Math Proofs Are Landing Faster Than We Can Read Them
+- date: Wed, 25 Nov 2026
+- link: https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/
 
-November 17, 2026 — GPT-6.2 Astra and Sol lower benchmark costs. Early testers disagree on what Astra is like to work with.
+November 25, 2026 — From Erdős problems to new bounds for matrix multiplication and Fourier transforms.
