@@ -210,3 +210,19 @@ Your running record of building fluency in agentic environments. The agent adds 
 **What you would look for in LayerLens** (you fill this):
 
 **Level**: pending.
+
+---
+
+## Why checking an agent's own evidence trail is the wrong thing to check against
+
+- **Plain explanation** (from the brief): The obvious way to verify an agent's claim is to check it against the evidence the agent itself cited. A financial-research multi-agent prototype (FinVeriQA) shows why that's a weak check: when the authors deliberately corrupted one figure in the shared evidence, the agent's own self-consistency *stayed confident* (its agreement score barely moved) while its actual accuracy collapsed. A validator reading that same corrupted evidence caught only 35-68% of the resulting errors; a validator checking against the untouched *original* source caught 77-90%. The authors' own conclusion: "verification must be independent of the evidence the writer saw."
+- **Example / counterexample**: in a live case study, both agent answers in the paper passed validation while describing AMD sample data under NVIDIA's and Alphabet's names — the validator, reading only what the agent had already cited, had no way to catch a mistake baked into the evidence it was handed. Counterexample/boundary: this specifically matters for claims about *facts in the world* (a price, a balance, a filing) that have an independent system of record to check against. For a purely subjective judgment (was this email appropriately worded, was this summary clear), there often isn't an "original source" independent of the agent's own output to fall back on — the lesson doesn't transfer cleanly there.
+- **When it does not apply**: anywhere there is no independent system of record at all — a creative or subjective task where the agent's output *is* the thing being judged, not a claim about some external fact a separate source could confirm or refute.
+- **This week's exercise**: pick one LayerLens system type (Salesforce, Stripe, SEC EDGAR, Gmail, Linear) and one existing grader that checks a numeric or factual claim on it. Does that grader verify against the system type's own underlying record, or could it plausibly be reading only text the agent itself already produced (a tool-call's printed output, a summary)? Write one sentence naming which, and if you're not sure, what you'd need to look at to find out.
+- **Source status**: FinVeriQA (arXiv:2611.25071) is abstract-only, read via the arXiv inbox this run. See `cards/finveriqa-financial-research-agents.md`.
+
+**Your explanation in your own words** (you fill this):
+
+**What you would look for in LayerLens** (you fill this):
+
+**Level**: pending.
