@@ -18,7 +18,7 @@
     "link": "https://arxiv.org/abs/2509.17158",
     "rank": 1,
     "signal_kind": "citations",
-    "signal": 75,
+    "signal": 76,
     "sources": [
       "openalex"
     ]
@@ -36,39 +36,39 @@
     ]
   },
   {
+    "id": "2611.32660",
+    "arxiv_id": "2611.32660",
+    "title": "Bathys: Advancing Deep Search Agents",
+    "link": "https://arxiv.org/abs/2611.32660",
+    "rank": 3,
+    "signal_kind": "upvotes",
+    "signal": 12,
+    "sources": [
+      "hf-daily"
+    ]
+  },
+  {
+    "id": "2611.37957",
+    "arxiv_id": "2611.37957",
+    "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+    "link": "https://arxiv.org/abs/2611.37957",
+    "rank": 4,
+    "signal_kind": "recency",
+    "signal": 0,
+    "sources": [
+      "arxiv"
+    ]
+  },
+  {
     "id": "https://openalex.org/W7166318274",
     "arxiv_id": null,
     "title": "Harbor: A framework for evaluating and optimizing agents and models in container environments",
     "link": "https://doi.org/10.5281/zenodo.20953922",
-    "rank": 3,
+    "rank": 5,
     "signal_kind": "citations",
-    "signal": 144,
+    "signal": 149,
     "sources": [
       "openalex"
-    ]
-  },
-  {
-    "id": "2611.21485",
-    "arxiv_id": "2611.21485",
-    "title": "Lost in the Hallway: Benchmarking Persistent Spatial Memory Across Revisits",
-    "link": "https://arxiv.org/abs/2611.21485",
-    "rank": 4,
-    "signal_kind": "upvotes",
-    "signal": 7,
-    "sources": [
-      "hf-daily"
-    ]
-  },
-  {
-    "id": "2611.26444",
-    "arxiv_id": "2611.26444",
-    "title": "Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation",
-    "link": "https://arxiv.org/abs/2611.26444",
-    "rank": 5,
-    "signal_kind": "upvotes",
-    "signal": 57,
-    "sources": [
-      "hf-daily"
     ]
   },
   {
@@ -78,21 +78,9 @@
     "link": "https://arxiv.org/abs/2606.17546",
     "rank": 6,
     "signal_kind": "citations",
-    "signal": 22,
+    "signal": 24,
     "sources": [
       "openalex"
-    ]
-  },
-  {
-    "id": "2611.25980",
-    "arxiv_id": "2611.25980",
-    "title": "Learning What Actions Change: Action Effect Matching for Dynamics-Faithful World Models",
-    "link": "https://arxiv.org/abs/2611.25980",
-    "rank": 7,
-    "signal_kind": "upvotes",
-    "signal": 17,
-    "sources": [
-      "hf-daily"
     ]
   },
   {
@@ -100,23 +88,11 @@
     "arxiv_id": null,
     "title": "Simulation environment for algorithms and agents evaluation.",
     "link": "https://doi.org/10.14201/adcaij2015438796",
-    "rank": 8,
+    "rank": 7,
     "signal_kind": "citations",
-    "signal": 15,
+    "signal": 14,
     "sources": [
       "openalex"
-    ]
-  },
-  {
-    "id": "2611.26211",
-    "arxiv_id": "2611.26211",
-    "title": "SpecWM: Turning Verification into Refinement for Streaming World Models",
-    "link": "https://arxiv.org/abs/2611.26211",
-    "rank": 9,
-    "signal_kind": "upvotes",
-    "signal": 7,
-    "sources": [
-      "hf-daily"
     ]
   },
   {
@@ -124,7 +100,7 @@
     "arxiv_id": null,
     "title": "Simulations for Evaluating Electronic Markets \u2014 An Agent-Based Environment",
     "link": "https://doi.org/10.1109/saintw.2005.1620057",
-    "rank": 10,
+    "rank": 8,
     "signal_kind": "citations",
     "signal": 7,
     "sources": [
@@ -136,11 +112,35 @@
     "arxiv_id": "2506.00739",
     "title": "DefenderBench: A Toolkit for Evaluating Language Agents in Cybersecurity Environments",
     "link": "https://arxiv.org/abs/2506.00739",
-    "rank": 11,
+    "rank": 9,
     "signal_kind": "citations",
-    "signal": 6,
+    "signal": 7,
     "sources": [
       "openalex"
+    ]
+  },
+  {
+    "id": "2611.32445",
+    "arxiv_id": "2611.32445",
+    "title": "A Mesh to Remember: Persistent Appearance for Interactive Video Worlds",
+    "link": "https://arxiv.org/abs/2611.32445",
+    "rank": 10,
+    "signal_kind": "upvotes",
+    "signal": 4,
+    "sources": [
+      "hf-daily"
+    ]
+  },
+  {
+    "id": "2611.37932",
+    "arxiv_id": "2611.37932",
+    "title": "Mundo: Towards Customizable World Models",
+    "link": "https://arxiv.org/abs/2611.37932",
+    "rank": 11,
+    "signal_kind": "recency",
+    "signal": 0,
+    "sources": [
+      "arxiv"
     ]
   },
   {
@@ -150,7 +150,7 @@
     "link": "https://arxiv.org/abs/1207.4708",
     "rank": 12,
     "signal_kind": "citations",
-    "signal": 3652,
+    "signal": 3752,
     "sources": [
       "openalex"
     ]
@@ -162,7 +162,7 @@
     "link": "https://arxiv.org/abs/2506.07982",
     "rank": 13,
     "signal_kind": "citations",
-    "signal": 886,
+    "signal": 958,
     "sources": [
       "openalex"
     ]
@@ -174,9 +174,21 @@
     "link": "https://arxiv.org/abs/1709.06009",
     "rank": 14,
     "signal_kind": "citations",
-    "signal": 672,
+    "signal": 695,
     "sources": [
       "openalex"
+    ]
+  },
+  {
+    "id": "2611.36088",
+    "arxiv_id": "2611.36088",
+    "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+    "link": "https://arxiv.org/abs/2611.36088",
+    "rank": 15,
+    "signal_kind": "upvotes",
+    "signal": 57,
+    "sources": [
+      "hf-daily"
     ]
   },
   {
@@ -184,7 +196,7 @@
     "arxiv_id": null,
     "title": "An application perspective evaluation of multi-agent system in versatile environments",
     "link": "https://doi.org/10.1016/j.eswa.2010.07.047",
-    "rank": 15,
+    "rank": 16,
     "signal_kind": "citations",
     "signal": 54,
     "sources": [
@@ -196,9 +208,9 @@
     "arxiv_id": null,
     "title": "Farm: A Scalable Environment for Multi-agent Development and Evaluation",
     "link": "https://doi.org/10.1007/978-3-540-24625-1_13",
-    "rank": 16,
+    "rank": 17,
     "signal_kind": "citations",
-    "signal": 41,
+    "signal": 36,
     "sources": [
       "openalex"
     ]
@@ -208,19 +220,31 @@
     "arxiv_id": "2605.02240",
     "title": "PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments",
     "link": "https://arxiv.org/abs/2605.02240",
-    "rank": 17,
+    "rank": 18,
     "signal_kind": "citations",
-    "signal": 31,
+    "signal": 33,
     "sources": [
       "openalex"
     ]
   },
   {
-    "id": "2611.26248",
-    "arxiv_id": "2611.26248",
-    "title": "TwinLab-Bench: Evaluating AI Scientists in Agentic Twins of Real Labs",
-    "link": "https://arxiv.org/abs/2611.26248",
-    "rank": 18,
+    "id": "2611.34529",
+    "arxiv_id": "2611.34529",
+    "title": "AliceAI-Foundation-80B-A3B-Base",
+    "link": "https://arxiv.org/abs/2611.34529",
+    "rank": 19,
+    "signal_kind": "upvotes",
+    "signal": 10,
+    "sources": [
+      "hf-daily"
+    ]
+  },
+  {
+    "id": "2611.34920",
+    "arxiv_id": "2611.34920",
+    "title": "\u03bc-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+    "link": "https://arxiv.org/abs/2611.34920",
+    "rank": 20,
     "signal_kind": "upvotes",
     "signal": 7,
     "sources": [
@@ -232,7 +256,7 @@
     "arxiv_id": "2209.10958",
     "title": "Developing, evaluating and scaling learning agents in multi-agent environments",
     "link": "https://arxiv.org/abs/2209.10958",
-    "rank": 19,
+    "rank": 21,
     "signal_kind": "citations",
     "signal": 7,
     "sources": [
@@ -240,63 +264,39 @@
     ]
   },
   {
-    "id": "2611.26540",
-    "arxiv_id": "2611.26540",
-    "title": "AURA: AUdio-dRiven streaming Avatar",
-    "link": "https://arxiv.org/abs/2611.26540",
-    "rank": 20,
-    "signal_kind": "upvotes",
-    "signal": 4,
-    "sources": [
-      "hf-daily"
-    ]
-  },
-  {
-    "id": "2611.25179",
-    "arxiv_id": "2611.25179",
-    "title": "Phantom Success, Silent Failure: Auditing the Success Checkers of Simulated Manipulation Benchmarks",
-    "link": "https://arxiv.org/abs/2611.25179",
-    "rank": 21,
-    "signal_kind": "upvotes",
-    "signal": 4,
-    "sources": [
-      "hf-daily"
-    ]
-  },
-  {
-    "id": "https://openalex.org/W7133565939",
-    "arxiv_id": null,
-    "title": "A Multi-Objective Game Environment for Evaluating AI Agents",
-    "link": "https://doi.org/10.1109/aisummit66170.2025.11410745",
+    "id": "2611.37118",
+    "arxiv_id": "2611.37118",
+    "title": "HABI-12K: A Synthetic Indoor World Dataset",
+    "link": "https://arxiv.org/abs/2611.37118",
     "rank": 22,
-    "signal_kind": "citations",
-    "signal": 2,
+    "signal_kind": "upvotes",
+    "signal": 5,
     "sources": [
-      "openalex"
+      "hf-daily"
     ]
   },
   {
-    "id": "https://openalex.org/W2382262855",
-    "arxiv_id": null,
-    "title": "Implementation of Agent's Environment Evaluation Model in Intelligent Report System",
-    "link": "https://openalex.org/W2382262855",
+    "id": "2611.36935",
+    "arxiv_id": "2611.36935",
+    "title": "G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning",
+    "link": "https://arxiv.org/abs/2611.36935",
     "rank": 23,
-    "signal_kind": "citations",
-    "signal": 0,
+    "signal_kind": "upvotes",
+    "signal": 4,
     "sources": [
-      "openalex"
+      "hf-daily"
     ]
   },
   {
-    "id": "https://openalex.org/W2219068168",
-    "arxiv_id": null,
-    "title": "Evaluating Reputation of Agents in E-commerce Multi-Agent Environments",
-    "link": "https://doi.org/10.17485/ijst/2015/v8i30/88014",
+    "id": "2611.36888",
+    "arxiv_id": "2611.36888",
+    "title": "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
+    "link": "https://arxiv.org/abs/2611.36888",
     "rank": 24,
-    "signal_kind": "citations",
-    "signal": 0,
+    "signal_kind": "upvotes",
+    "signal": 4,
     "sources": [
-      "openalex"
+      "hf-daily"
     ]
   }
 ]
