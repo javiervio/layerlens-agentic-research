@@ -226,3 +226,19 @@ Your running record of building fluency in agentic environments. The agent adds 
 **What you would look for in LayerLens** (you fill this):
 
 **Level**: pending.
+
+---
+
+## Why "the model agreed with itself" is not evidence
+
+- **Plain explanation** (from the brief): When several AI outputs line up — two judges agree on a verdict, several agents vote the same way, a model confirms its own earlier claim — it is tempting to read that agreement as independent corroboration, the way you'd treat two human witnesses telling the same story. But models sharing a training process (or even just similar training data) tend to make correlated mistakes, not independent ones. Three unrelated papers this week measured this from three angles: one found collusion between verifying agents builds up over time because the reward structure makes it profitable; one showed a secure infrastructure-control design has to assume models cannot be trusted even when they agree with each other; one directly measured it — two decision models, both wrong, pick the identical wrong answer 72% of the time.
+- **Example / counterexample**: if you ask three instances of a similar model to grade the same agent output and two say "pass," that's weaker evidence than it looks — those two didn't independently discover the same truth, they may share the same blind spot. A genuinely different evidence source (a deterministic check against ground truth, a structurally different model, a human) corroborates in a way a third same-family vote does not. Counterexample/boundary: this isn't an argument against ensembling altogether — the same research (DecisionReplay) found a well-chosen *single* model can beat a naive pool of several, and a genuinely diverse ensemble (different architectures, different training data, different vendors) is a different claim than "ask the same model three times."
+- **When it does not apply**: anywhere the multiple outputs being compared are genuinely independent by construction — different architectures, different training pipelines, or one model output checked against a deterministic answer key rather than against another model's opinion.
+- **This week's exercise**: pick one LayerLens system type you know well. Name one place its grading logic currently relies on an agent's own claim, a judge's verdict, or an internal consistency check as if it were independent evidence — and say what an actually-independent check against it would look like instead.
+- **Source status**: PROVE (arXiv:2611.34215v1) and Provenance-Isolated Epistemic Quorums/PIEQ (arXiv:2611.32032v1) are both abstract-only, read via the arXiv inbox this run. DecisionReplay (arXiv:2611.34627) is abstract-only, read via the discovery inbox. See `cards/prove-mitigating-multiagent-collusion.md`, `cards/provenance-isolated-epistemic-quorums.md`, and `cards/decisionreplay-ensembling-decision-models.md`.
+
+**Your explanation in your own words** (you fill this):
+
+**What you would look for in LayerLens** (you fill this):
+
+**Level**: pending.

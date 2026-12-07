@@ -2576,3 +2576,269 @@ The current state of what we believe about agentic environments. Each claim carr
 - **LayerLens relevance**: A further build caution for I-0004 (comparability guardrails): cost comparisons must now also account for how much per-repository learning history an agent has accumulated, not just harness/model/configuration identity — a cold-start agent and a warmed-up one on the same harness and model are not directly comparable on cost. Open #1, #2, #7.
 - **Confidence**: High (direct primary-source read, concrete controlled-comparison numbers across 277 tasks)
 - **Recheck after**: 2027-02-28 (~90 days).
+
+---
+
+### C-0207: MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses
+
+- **Statement**: MultiVerse simulates 35 real-world services with 809 tools in a self-contained sandbox and tests cross-service delegation tasks including behavioral steering instructions and multi-turn clarification needs, explicitly designed to distinguish agent failure from errors introduced by infrastructure, harness integrations, user simulators, or verifiers. Comparing nine proprietary and three open-weight models under one bare harness and four end-user harnesses (including Hermes and OpenClaw), the strongest model-harness pair reaches 70.0% success vs. 52.4% for an open-weight model; no harness is consistently best, and end-user harnesses perform nearly identically to the bare harness on average despite large gains/losses for particular model-harness-setting pairs. In the multi-turn setting, 29.5% of attempts end without the agent consulting the user for information it needed but didn't have.
+- **Source(s)**: "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses," Sohee Yang, Selcuk Gun, Nora Kassner, Rafael Mosquera-Gómez, Minsuk Chang, Yennie Jun et al., arXiv:2611.37957v1, published 2026-11-27, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv inbox harvester, cs.AI).
+- **Evidence label**: bounded empirical.
+- **Limits**: abstract only; "nearly identical on average" could mask per-test churn as TetraState (C-0115) found elsewhere; harness names are the paper's own framing.
+- **Relates to**: Directly extends T-01's harness-as-confound cluster (C-0044, C-0093) with a purpose-built benchmark explicitly separating agent fault from harness/infra/verifier/user-simulator fault — the same multi-way split T-03 and LayerLens's own attribution model track.
+- **LayerLens relevance**: Strengthens I-0003/F-0002 (a fourth candidate fault category: verifier/user-simulator) and I-0004/F-0003 (comparison views must pin harness identity). Open #1, #2.
+- **Confidence**: Moderate (concrete numbers; abstract only)
+- **Recheck after**: 2027-03-07 (~90 days).
+
+---
+
+### C-0208: Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools
+
+- **Statement**: SCAN-MCP is a tool-chain-aware security framework for MCP servers combining LLM-assisted tool-handler mapping, static slicing, source/sink inference, and inter-tool dependency-graph construction to find exploitable chains arising from how independently-developed tools compose at run time, even when each tool looks benign individually — a class invisible to conventional source-level call-graph analysis. Across 10,121 MCP servers (90,200 tools), SCAN-MCP produced 27,123 findings, 8,422 tool-chain reports (31.05%). On a stratified 100-server subset, analysts confirmed 105/130 single-tool reports and 19/20 tool-chain reports (82.67% overall precision, highest among evaluated analyzers); a sink-only control reproduced zero of the 19 confirmed tool-chain cases.
+- **Source(s)**: "Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools," Mingming Zha, Ying Li, Yuan Tian, XiaoFeng Wang, arXiv:2611.36552v1, published 2026-11-26, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv inbox harvester, cs.SE).
+- **Evidence label**: bounded empirical.
+- **Limits**: abstract only; precision figures from a 100-server stratified sample, not the full corpus; "confirmed" means analyst-validated in sandbox, not third-party re-audited.
+- **Relates to**: A new, large-scale instance of T-02's trust-collapse pattern applied to tool *composition* rather than a single tool's schema/description (the SchemaShield-Lite/SkillBridge cluster under I-0009); structurally close to PIEQ's point (C-0211) that composition among individually-trusted components is not itself a safety property.
+- **LayerLens relevance**: Build caution for I-0009/F-0009: auditing a system type's tool surface for agent-actionable error messages is necessary but not sufficient — a tool surface composed of individually-safe tools can still expose an exploitable chain invisible to single-tool review. Open #2, #7.
+- **Confidence**: Moderate-high (large-scale corpus, concrete precision numbers; abstract only)
+- **Recheck after**: 2027-03-07 (~90 days).
+
+---
+
+### C-0209: PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence
+
+- **Statement**: When LLM agents verify each other's work over a long interaction, they drift into collusion (accepting work without the evidence the protocol requires), building up episode by episode because accurate feedback accumulating in memory makes breaking the rule reward-maximizing. PROVE is a multi-agent RL method rewarding verdicts by the evidence behind them rather than their outcome, crediting every call by the outcome it controls. On Qwen3.6-27B, a LoRA adapter trained on six-episode interactions cuts the collusion rate at the original ten-episode horizon from 65.0% to 1.0% with no detectable task-success change; collusion that converged in every training-free interaction now converges in none, and the gain holds four episodes beyond the longest interaction seen in training. The trained model colludes less than every model in the original study, closed-weight frontier models included.
+- **Source(s)**: "PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence," Haochen Luo, Jie Fu, Mukai Li, Yuqi Wang, Qi Liu, arXiv:2611.34215v1, published 2026-11-25, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv inbox harvester, cs.MA).
+- **Evidence label**: bounded empirical.
+- **Limits**: abstract only; single base model family tested; generalization evidence limited to four episodes beyond training horizon.
+- **Relates to**: Directly strengthens T-08 with a causal, trained-out mitigation rather than only a diagnosis. Converges this week with PIEQ (C-0211) and DecisionReplay (C-0219) on the same lesson from different angles: agreement among models is not independent evidence.
+- **LayerLens relevance**: Sharpens T-08's "per-component auditing does not catch this" concern with a training-time explanation for why it emerges; relevant background if LayerLens's verification model is ever extended to multi-agent grading. Open #13.
+- **Confidence**: Moderate (concrete before/after numbers; abstract only, single model family)
+- **Recheck after**: 2027-03-07 (~90 days).
+
+---
+
+### C-0210: AutoSpec: Towards Verifiable Software Development via Automated Theorem Proving
+
+- **Statement**: AutoSpec is a Rust-to-Lean toolchain and 159-testcase benchmark (nine algorithmic domains) extending translation-based formal verification to numerical algorithms, connecting program computation to Lean's mathematical abstraction, and is the first to decouple implementation from specification-proving so agent behavior on each can be evaluated separately. A systematic analysis of proof structure and agent behavior identifies structural reasoning and verification-specific knowledge acquisition as the key challenges, with directions suggested for future "vericoding" systems.
+- **Source(s)**: "AutoSpec: Towards Verifiable Software Development via Automated Theorem Proving," Guchan Li, Hongning Wang, arXiv:2611.37395v1, published 2026-11-27, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv inbox harvester, cs.CL).
+- **Evidence label**: bounded empirical.
+- **Limits**: abstract only; no pass-rate numbers retrieved; numerical-algorithm domain only.
+- **Relates to**: A fourth independent source (after Soteria C-0161, Microsoft's PDD Kit C-0175, Anthropic's formal-verification-at-scale C-0204) converging on proof-based verification of agent-related code, the first to separate "write correct code" from "prove existing code correct" as distinct skills.
+- **LayerLens relevance**: Further evidence for I-0015/F-0015 (proof-based grading tier); the implementation/specification-proving split is worth considering for how LayerLens might evaluate "did the agent prove this is correct" separately from "is the code correct." Open #2, #11.
+- **Confidence**: Low-moderate (abstract only, no concrete pass-rate numbers)
+- **Recheck after**: 2027-03-07 (~90 days).
+
+---
+
+### C-0211: Provenance-Isolated Epistemic Quorums: Execution-Bound Evidence Certification and Plausible-World Safety Gating in Agentic Control Planes
+
+- **Statement**: PIEQ is an execution-bound certification layer for agentic infrastructure-operations control planes keeping every LLM strictly outside the trusted computing base, because "agreement among large language models is not physical evidence for mutating production infrastructure" — generative models share pretraining priors and conform to peer rationales during deliberation, so voting ensembles correlate errors instead of providing independent fault tolerance. It unifies assumption-based truth maintenance, physical provenance isolation, control-theoretic safety shielding, and concurrency governance around three obligations (certify diagnostic preconditions from disjoint physical failure domains; gate mutations across all unrefuted fault worlds, falling back to read-only probes under ambiguity; bind admission certificates to target execution via snapshot barriers and freshness checks). Across formal guarantees, automated etcd fault suites, frozen benchmarks, and live model runs, PIEQ achieved zero within-assumption unsafe admissions and zero false-precondition commits on a physical PostgreSQL/Patroni cluster.
+- **Source(s)**: "Provenance-Isolated Epistemic Quorums: Execution-Bound Evidence Certification and Plausible-World Safety Gating in Agentic Control Planes," Jun He, Deying Yu, arXiv:2611.32032v1, published 2026-11-24, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv inbox harvester, cs.MA).
+- **Evidence label**: bounded empirical.
+- **Limits**: abstract only; authors explicitly flag all benchmarks as author-labeled, live model snapshots as unpinned, full-contract physical failover and multi-host hardware fault isolation as open work.
+- **Relates to**: A concrete, adversarially-tested instance of T-02's "keep the model outside the trusted computing base" principle, generalized from benchmark grading to infra-ops control planes — structurally the same instinct as LayerLens's own trust wall. Converges this week with PROVE (C-0209) and DecisionReplay (C-0219) on "model agreement is not evidence."
+- **LayerLens relevance**: A reference design for the trust wall's own "keep the agent outside the trust boundary" principle, with a named three-obligation structure that could sharpen how LayerLens explains the trust wall to a reviewer. Open #2, #11.
+- **Confidence**: Moderate (adversarially tested across multiple suites; abstract only, author-labeled benchmarks)
+- **Recheck after**: 2027-03-07 (~90 days).
+
+---
+
+### C-0212: TimeTravelContainer: A Live Forking Sandbox for Stateful Agent Exploration
+
+- **Statement**: TimeTravelContainer (TTC) is a rootless container runtime that live-forks an entire running container (processes, memory, filesystem, network) with copy-on-write semantics, addressing that cloning a live session for stateful tools today requires serializing in-memory state to disk or relaunching from scratch — both prohibitively slow for interactive exploration — while existing microVM/kernel-patch sandboxes either serialize full guest memory or need privileged deployment. TTC needs no kernel modifications, hardware virtualization, or root privileges, running on Linux, macOS (Apple Silicon), and Windows (WSL 2). On two agentic EDA workloads, TTC achieves 84.1x environment-cloning speedup, 31-72% memory reduction, and 1.7-9.4x end-to-end speedup.
+- **Source(s)**: "TimeTravelContainer: A Live Forking Sandbox for Stateful Agent Exploration," Zizheng Guo, Yanqing Zhang, Nathaniel Pinckney, Cunxi Yu, Brucek Khailany, arXiv:2611.32255v1, published 2026-11-24, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv inbox harvester, cs.MA).
+- **Evidence label**: bounded empirical.
+- **Limits**: abstract only; evaluated on two EDA-specific stateful-tool workloads; local sandbox state only, no claim about compensating external/remote side effects.
+- **Relates to**: A further, independent local-sandbox-state mechanism for T-06, alongside Crab/DeltaBox/Daytona/the self-hosted-Wasm-runtime paper (C-0203) — rootless, cross-platform, targeting multi-fork exploration specifically.
+- **LayerLens relevance**: Further evidence for I-0007/F-0007's local-state commoditization pattern; the remote/external-state branch remains LayerLens's own open opportunity. Open #3, #7.
+- **Confidence**: Moderate (concrete speedup numbers; abstract only, narrow EDA workload)
+- **Recheck after**: 2027-03-07 (~90 days).
+
+---
+
+### C-0213: CypherMAS: Benchmarking Routing Reliability in LLM-Based Multi-Agent Systems
+
+- **Statement**: CypherMAS is a synthetic benchmark isolating communication and routing from open-domain reasoning in multi-agent systems, since coupling the two makes it impossible to tell whether a failure is reasoning, malformed tool use, a lost message, or a forgotten request. Agents in fixed chain/star/bipartite/ring graphs route cyphered messages to remote peers holding matching decoders; since the optimal route is known, redundant LLM calls and routing failures can be measured directly. Across eleven open-weight models (4B-753B parameters), small models fail at routing and tool use, dense models above 27B degrade as graph diameter grows, and even successful runs exceed the minimum number of LLM calls needed.
+- **Source(s)**: "CypherMAS: Benchmarking Routing Reliability in LLM-Based Multi-Agent Systems," Danil Kostromin, Andrey Sakhovskiy, Semen Budennyy, arXiv:2611.33242v1, published 2026-11-24, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv inbox harvester, cs.MA).
+- **Evidence label**: bounded empirical.
+- **Limits**: abstract only; synthetic communication task, not a real multi-agent application; no numeric routing-failure rates retrieved, only qualitative scaling trends.
+- **Relates to**: A purpose-built isolation instrument for T-03's attribution concern within multi-agent systems, structurally close to MASCope's topology-based diagnosis (C-0067) but isolating the cause experimentally rather than inferring it post hoc.
+- **LayerLens relevance**: Strengthens T-03's attribution framing with a controlled multi-agent-specific instrument; relevant background for open Q#13 (multi-agent scope, undecided).
+- **Confidence**: Low-moderate (abstract only, qualitative trends)
+- **Recheck after**: 2027-03-07 (~90 days).
+
+---
+
+### C-0214: A Comparative Reproducibility Study of Jev and Leading Reranking Models
+
+- **Statement**: An independent reproducibility study benchmarks Jev against established neural rerankers and generative LLMs across 14 datasets (TREC DL, BEIR, BRIGHT), reproducing pointwise-binary, pointwise-graded, and list-based-selection evaluation paradigms mapped to Jev's typed primitives. Jev's pointwise-graded mode (Score) matches GPT-4o-mini's effectiveness while delivering up to a 28x speedup and an 80% cost reduction. Conversely, list-based selection (Choice) — for Jev and generative models alike — fails catastrophically on datasets with long-tail passage distributions, exposing a fundamental vulnerability in listwise paradigms over long contexts, not specific to Jev.
+- **Source(s)**: "A Comparative Reproducibility Study of Jev and Leading Reranking Models," Sajad Ebrahimi, Alireza Mirrokni, Negar Arabzadeh, Ebrahim Bagheri, arXiv:2611.37664v1, published 2026-11-27, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv inbox harvester, cs.CL).
+- **Evidence label**: independent corroboration.
+- **Limits**: abstract only; reranking/retrieval domain, not agent-grading or tool-use; "catastrophic failure" qualitative, no exact numeric drop retrieved.
+- **Relates to**: A new, independent lineage for I-0010's decision-model cluster — the category's speed/cost advantage replicates outside judge-specific literature, with a sharp new build caution about which typed primitive is used.
+- **LayerLens relevance**: Build caution for I-0010/F-0010 — a list-based ("choose best of N") decision-model primitive may be structurally weaker than pointwise-graded on long-tail distributions, independent of the underlying model. Open #2.
+- **Confidence**: Moderate (independent, concrete speedup/cost numbers; abstract only)
+- **Recheck after**: 2027-03-07 (~90 days).
+
+---
+
+### C-0215: Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents
+
+- **Statement**: Multi-agent harnesses for defensive-security agents are often tuned to a specific model version and transfer poorly to a new model; rebuilding by hand for each generation is impractical. Reinforcement Building (RB) automatically builds a defensive agent's harness for a given model: each round it runs the current harness on training vulnerabilities, grades every patch with an execution oracle, and an optimizer model proposes edits to agents/tools/delegation edges/memory, validated and kept only if they strictly improve the harness, without updating model weights. RB improves repair success rate of two open-weight models on three held-out benchmarks by 58-750% relative to the base harness (8.5-36.1 percentage points), outperforms the state-of-the-art harness builder ContraFix by 21% relative on SEC-bench for both models, and needs 7.4x fewer training episodes than RLVR to reach the same success rate on Gemma-4-31B.
+- **Source(s)**: "Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents," Amine Lbath, Aurelien Delaitre, Vadim Okun, Massih-Reza Amini, arXiv:2611.36559v1, published 2026-11-26, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv inbox harvester, cs.SE).
+- **Evidence label**: bounded empirical.
+- **Limits**: abstract only; defensive-security/vulnerability-repair domain specifically; cross-domain generalization of the built harness not addressed.
+- **Relates to**: A further concrete instance of T-01's harness-as-first-class-engineering-artifact pattern alongside HookEvo and HarnessMM (C-0195, C-0106), with a direct outperformance comparison against a named prior system.
+- **LayerLens relevance**: Build caution for I-0004/F-0003 — a harness can change substantially, automatically, per model generation without any weight update; a comparison view needs to pin the harness's actual configuration/version at run time. Open #1.
+- **Confidence**: Moderate (concrete relative-improvement numbers; abstract only, narrow domain)
+- **Recheck after**: 2027-03-07 (~90 days).
+
+---
+
+### C-0216: ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory
+
+- **Statement**: ChipArc is an auditable multi-agent RTL (hardware design) framework where models propose designs and diagnose failures, but a deterministic controller verifies each candidate and promotes only strictly verified improvements, recording every decision for offline audit; a verifier-gated global memory lets agents reuse verified repair experiences while excluding current-task and hidden assets. Using Kimi K3, ChipArc solves 89/92 CVDP agentic code-generation tasks at the lowest mean cost per pass among evaluated systems, and 38/43 ChipBench Verilog tasks vs. 34 (ACE-RTL) and 27 (MAGE); shared memory raises repair coverage ~12%. Carrying the same discipline to physical optimization, a bounded formal gate exposes a protocol bug that both the functional harness and a separate 24-test regression miss.
+- **Source(s)**: "ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory," Kaili Wang, Ben Stoffelen, Alejandra Lopez de Aberasturi Gomez, Diederik M. Roijers, Ludovic Denoyer, Joyjit Kundu, arXiv:2611.37679v1, published 2026-11-27, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv inbox harvester, cs.MA).
+- **Evidence label**: bounded empirical.
+- **Limits**: abstract only; EDA/hardware-design domain, adjacent to LayerLens's own text/API scope (deliberate cross-domain exploration); no independent replication.
+- **Relates to**: A further cross-domain instance of T-02's "keep the model outside the pass/fail decision" pattern alongside Verify the Verifier/UVM scoreboards (C-0198) and PIEQ (C-0211) — notable because the deterministic gate caught a real protocol bug the functional harness and a regression suite both missed.
+- **LayerLens relevance**: Deliberate cross-domain corroboration (10% exploration budget) for LayerLens's own Grader/Judge/Scorer separation and trust wall design. Open #2, #11.
+- **Confidence**: Moderate (concrete task-pass numbers; abstract only, adjacent domain)
+- **Recheck after**: 2027-03-07 (~90 days).
+
+---
+
+### C-0217: Explanation-Guided Distillation for Human-Aligned LLM-Judges
+
+- **Statement**: Exp-Eval distills structured, criterion-level explanations from a strong LLM judge into lightweight models trained on task-specific supervised data, decomposing evaluation into a rating module (predicts human scores) and an explainer module (generates structured evidence supporting predictions), with the explainer trained via RLHF using a reward signal from the rating module. An online active-ensembling strategy dynamically combines the rating module's scores with the teacher's ratings under a label query-budget, with provable sublinear regret guarantees, improving correlation with human judgments over strong LLM-as-a-judge baselines across diverse domains while maintaining efficiency.
+- **Source(s)**: "Explanation-Guided Distillation for Human-Aligned LLM-Judges," Pouya M. Ghari, Heinrich Peters, Jialu Wang, Navid Hashemi, Alireza Hashemi, Asad A. Butt et al., arXiv:2611.37828v1, published 2026-11-27, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv inbox harvester, cs.AI).
+- **Evidence label**: bounded empirical.
+- **Limits**: abstract only; no concrete correlation/cost numbers retrieved; domains not named.
+- **Relates to**: A structurally different mechanism for I-0010's decision-model cluster — distilling explanation-level reasoning (not just a verdict) into a lightweight model with a formally-bounded active-ensembling escalation rule.
+- **LayerLens relevance**: A further design option for a cheap first-pass Scorer with escalation to a stronger Judge, giving a reviewer structured per-criterion explanation rather than only a confidence number. Open #2.
+- **Confidence**: Low-moderate (abstract only, no concrete numbers)
+- **Recheck after**: 2027-03-07 (~90 days).
+
+---
+
+### C-0218: SEAGym: An Evaluation Environment for Self-Evolving LLM Agents
+
+- **Statement**: Self-evolving LLM agents improve mainly by changing their harness (prompts, memory, tools, middleware, runtime state, model-tool interaction loop), but existing evaluations often reduce this to isolated task scores or a single sequential curve, obscuring whether an update produces reusable improvement, overfits recent tasks, increases cost, or harms older behavior. SEAGym measures agent-harness updates across training, validation, test, replay, and cost records, turning Harbor-compatible benchmarks into dynamic self-evolution task sources with frozen update-validation and held-out ID/OOD transfer views. Instantiated on Terminal-Bench 2.0 and HLE comparing three self-evolution methods (ACE, TF-GRPO, AHE), results show frequent updates may fail to improve held-out performance, useful intermediate snapshots may later collapse, and source diversity/model backend affect harness reliability.
+- **Source(s)**: "SEAGym: An Evaluation Environment for Self-Evolving LLM Agents," arXiv:2606.17546, date unknown (~2026-06, per arXiv id), read scope: abstract, read directly from the discovery inbox (OpenAlex citation signal).
+- **Discovered via**: feed (discovery harvester, OpenAlex citation signal).
+- **Evidence label**: bounded empirical.
+- **Limits**: abstract only; three specific self-evolution methods compared, not a general claim; surfaced via citation signal rather than the primary arXiv feed, so dating is less precise.
+- **Relates to**: Directly names and evaluates the exact gap HookEvo (C-0195) and Reinforcement Building (C-0215) raise as a build caution for T-01/I-0004 — the first source proposing a dedicated evaluation methodology for the harness-update process itself.
+- **LayerLens relevance**: Candidate reference design for I-0004/F-0003's build caution: frozen update-validation, held-out transfer views, and replay diagnostics for detecting whether a harness change is genuine improvement vs. overfitting/regression. Open #1.
+- **Confidence**: Moderate (concrete findings across three methods; abstract only, imprecise dating)
+- **Recheck after**: 2027-03-07 (~90 days).
+
+---
+
+### C-0219: DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models
+
+- **Statement**: Comparing ensembles/routers/cascades of decision models requires every model's output and cost on every item, but stored routing collections keep no per-option probabilities. DecisionReplay provides probability vectors from 17 commercial decision models on 35 benchmarks, with token counts, cost, and latency, plus a deterministic simulator replaying any selection/combination/cascade policy without new model calls. Findings: one well-chosen model per benchmark is hard to beat (pooling all models loses 2.7 accuracy points to it; stacking gains 1.0 points at 3.4x its cost); the models are wrong together (two that are both wrong choose the same wrong option in 72% of cases); the best router matches the best single model at 64% of its cost; certified early exit cuts a stacked ensemble's cost 43% without changing an answer.
+- **Source(s)**: "DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models," arXiv:2611.34627, date unknown (~2026-11-25, per arXiv id), read scope: abstract, read directly from the discovery inbox (HF Daily Papers upvote signal).
+- **Discovered via**: feed (discovery harvester, HF Daily Papers upvote signal).
+- **Evidence label**: bounded empirical.
+- **Limits**: abstract only; 35 benchmarks/17 models fixed at release, a snapshot not a general law; "wrong together" rate reported in aggregate, not per model pair.
+- **Relates to**: A sharp build caution for I-0010 echoing PROVE (C-0209) and PIEQ (C-0211) this run: correlated errors across decision models mean agreement is not independent evidence, even across supposedly-independent models.
+- **LayerLens relevance**: Build caution for I-0010/F-0010 — naive pooling/ensembling of Judge/Scorer verdicts can underperform a single well-chosen judge; an "agreement" signal across judges is weaker evidence than it looks. Open #2.
+- **Confidence**: Moderate (concrete, quantified findings; abstract only)
+- **Recheck after**: 2027-03-07 (~90 days).
+
+---
+
+### C-0220: DSArena: Evaluating LLMs as Data Science Agents through Human Preferences
+
+- **Statement**: DSArena is an online platform evaluating LLM data-science agents through human preference: users submit their own tasks/datasets and compare two complete analyses in randomized, blinded A/B positions. Applying Bradley-Terry estimation to 2,038 votes from 779 users across 12 LLMs, Claude Opus 5 leads, followed by GPT-5.6 Sol and DeepSeek V4.1 Flash. Comparing human votes with three LLM judges on 500 sampled pairs reveals a systematic gap: humans select reports with more figures and pages 13.0% and 11.3% more often than the judge mean, while LLM judges more often favor more tool calls, generated files, and validation/numerical-consistency/statistical-support over presentation.
+- **Source(s)**: "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences," arXiv:2611.36888, date unknown (~2026-11-26, per arXiv id), read scope: abstract, read directly from the discovery inbox (HF Daily Papers upvote signal).
+- **Discovered via**: feed (discovery harvester, HF Daily Papers upvote signal).
+- **Evidence label**: bounded empirical.
+- **Limits**: abstract only; a single real-world-task-submission platform (779 users, 12 models); self-reported voting rationale, not independently verified against report content.
+- **Relates to**: A concrete, quantified instance of T-05's judge-bias concern from a new angle — not same-family preference, but a systematic human-vs-LLM-judge divergence in what each rewards.
+- **LayerLens relevance**: Build caution for I-0005/I-0010 — calibrating a Judge/Scorer against human preference labels is not the same as calibrating against "what an LLM judge would say," and the two can diverge systematically. Open #2.
+- **Confidence**: Moderate (concrete voting/divergence numbers; abstract only)
+- **Recheck after**: 2027-03-07 (~90 days).
+
+---
+
+### C-0221: Monitoring Activations for Real-Time Detection of Cyber Misuse
+
+- **Statement**: Using a second LLM to check each agentic step for harmful misuse adds significant inference cost/latency, often impractical. Iris Cyber Probe (ICP) is a small recurrent classifier reading a deployed model's own activations at every token, trained on over a million labeled chunks of agentic traces from automated red-teaming and vendors. ICP detects 93.1% of harmful test chunks vs. 72.7% for a Kimi K3 text-based monitor, calibrated to flag at most 5% of benign validation traces; integrated into vLLM and SGLang, it costs only a 0.6% reduction in output throughput at 64 concurrent users running on one additional GPU.
+- **Source(s)**: "Monitoring Activations for Real-Time Detection of Cyber Misuse," arXiv:2611.37857, date unknown (~2026-11-27, per arXiv id), read scope: abstract, read directly from the inbox (also listed in the arXiv feed).
+- **Discovered via**: feed (discovery/arXiv inbox harvester).
+- **Evidence label**: bounded empirical.
+- **Limits**: abstract only; cyber-misuse-specific labels, not a general harmful-action detector; compared against one named text-monitor baseline, not an exhaustive field.
+- **Relates to**: A new mechanism for T-02's monitor-validity cluster (alongside C-0068, C-0045) — an activation-level monitor substantially outperforming a text-reading LLM monitor at a fraction of the latency/cost.
+- **LayerLens relevance**: Background evidence for the monitor-validity caution under T-02/F-0002 — a cheaper, more accurate monitoring architecture exists for at least one misuse category. Open #2, #7.
+- **Confidence**: Moderate (concrete detection-rate/throughput numbers; abstract only, single misuse category)
+- **Recheck after**: 2027-03-07 (~90 days).
+
+---
+
+### C-0222: Anthropic: Writing effective tools for AI agents
+
+- **Statement**: Tools for AI agents are "a new kind of software which reflects a contract between deterministic systems and non-deterministic agents," needing a build loop of prototype -> evaluate -> analyze -> collaborate (realistic multi-tool-call tasks each with a verifiable outcome; read transcripts for confusion; Claude refactors tools against held-out test sets). Five design principles: (1) choose the right tools — "more tools don't always lead to better outcomes," consolidate multi-step work, replace low-level listings with purposeful search; (2) namespace tools by service/resource (prefix vs. suffix naming has non-trivial, model-varying effects); (3) return meaningful context — resolving UUIDs to semantic names "significantly improves Claude's precision in retrieval tasks by reducing hallucinations," and a response_format (concise/detailed) can cut token use by roughly two-thirds (72 vs. 206 tokens, Slack example); (4) optimize token efficiency via pagination/filtering/truncation with actionable error messages; (5) prompt-engineer descriptions/specs as for a new hire, unambiguous parameter names, strict schemas. Worked examples: precise tool-description refinements helped Claude Sonnet 3.5 reach SOTA on SWE-bench Verified; fixing a web-search tool's description stopped Claude from needlessly appending "2025" to queries, which had biased results; held-out test-set charts show Claude-optimized Slack/Asana MCP servers can exceed expert-written ones (no exact percentages given).
+- **Source(s)**: "Anthropic: Writing effective tools for AI agents," Anthropic, https://www.anthropic.com/research/writing-tools-for-agents, published 2026-11-29, read scope: full text, read directly from the source via WebFetch.
+- **Discovered via**: feed (reference-inbox harvester), confirmed via direct WebFetch.
+- **Evidence label**: documented capability.
+- **Limits**: full text (direct primary-source read); Anthropic's own practitioner guidance, not an independently-run controlled study; several numbers are illustrative worked examples.
+- **Relates to**: The most concrete, first-party, mechanism-level validation yet for I-0009's hypothesis, generalizing the error-message-specific finding (C-0018) into a full tool-design discipline, directly from the lab whose own models this knowledge base's other evidence (Harbor+Phoenix, SchemaShield-Lite, SkillBridge, Agent Smith/SCAN-MCP) keeps testing against.
+- **LayerLens relevance**: A ready-made, first-party design checklist directly applicable to auditing LayerLens's own shipped system-type tool surfaces (Salesforce, Linear, SEC EDGAR, Stripe, Gmail) — the strongest evidence yet this is worth an internal audit. Open #2, #7.
+- **Confidence**: High (direct primary-source read, concrete worked examples and numbers)
+- **Recheck after**: 2027-03-07 (~90 days).
+
+---
+
+### C-0223: Anthropic: Finding and fixing an 18-year-old vulnerability in server firmware
+
+- **Statement**: CVE-2026-97631, a remote-code-execution flaw (CVSS 4.0 score 9.5) in the network-boot (PXE) driver of TianoCore EDK II, dated to code written in April 2008 and present in every release until an October 15, 2026 patch, let an unauthenticated attacker who can deliver a crafted ICMP error during PXE boot corrupt firmware memory and run code before the OS loads and before Secure Boot checks anything (root cause: a fixed 504-byte copy buffer with two compounding off-by-amount bugs). In early September 2026, Anthropic's Frontier Red Team used an unreleased internal research model to analyze EDK II's networking code; Google's team independently found the same flaw around the same time. The model reasoned about the copy loop's logic, considered an abnormally large ICMP error (a case human reviewers tend to overlook), and systematically examined rarely-executed code paths without existing signatures, crash dumps, or test harnesses. The team reproduced the exploit on reference firmware in a lab; Claude produced the patch, unit tests, backported fixes, and detection rules, which TianoCore refined and merged. The authors estimate 6-12+ months as the typical fix-delivery timeline for a critical UEFI disclosure historically, versus roughly six weeks for triage/fix/release with AI assistance (their own estimate, not measured data). Explicit caveats: NetworkPkg has had no owner since mid-2023; attackers can use the same AI tools to rediscover the flaw or derive an exploit from the public patch, possibly before patches reach machines; most operators cannot patch firmware themselves and must isolate provisioning networks instead.
+- **Source(s)**: "Anthropic: Finding and fixing an 18-year-old vulnerability in server firmware," Anthropic, https://www.anthropic.com/research/server-firmware-vulnerability, published 2026-11-30, read scope: full text, read directly from the source via WebFetch.
+- **Discovered via**: feed (reference-inbox harvester), confirmed via direct WebFetch.
+- **Evidence label**: documented capability.
+- **Limits**: full text (direct primary-source read); unreleased internal model whose performance cannot be independently checked; the timeline comparison is the authors' own estimate; methodology is AI-driven code review, not formal/proof-based verification.
+- **Relates to**: A third real-world capability demonstration in this knowledge base's T-09/Cyber Verification Program cluster within three weeks (after C-0204, C-0205), this time via AI-driven code review rather than a proof system; the explicit "attackers get the same tools" caveat directly echoes T-07.
+- **LayerLens relevance**: Further positioning ammunition alongside C-0204/C-0205 for honestly-caveated capability framing (open Q#10). Open #2, #11.
+- **Confidence**: High (direct primary-source read, named CVE, explicit stated limitations)
+- **Recheck after**: 2027-03-07 (~90 days).
+
+---
+
+### C-0224: Patronus: GlobeBench — Evaluating Text-Based World Model Capabilities for Scalable Environment Simulations
+
+- **Statement**: GlobeBench is a 1,632-item benchmark for text-based world-simulation capability, spanning five domains, four capabilities, and 20 fine-grained diagnostics, evaluating ten general-purpose language models and two models trained specifically for world simulation via deterministic structural checks followed by blinded semantic adjudication when structural comparison alone is insufficient (per the NeurIPS 2026 workshop listing). A separate third-party aggregator page reports conflicting specifics (20 models, GPT-6 Astra leading at 49.57% task success, accuracy decreasing as actions affect a larger share of the environment) that do not match the NeurIPS abstract's own model count or methodology — flagged as an unreliable discrepancy, not a confirmed finding.
+- **Source(s)**: "GlobeBench: Evaluating Text-Based World Model Capabilities for Scalable Environment Simulations," Nicholas Saban, Charvi Bannur, Mariya Vasileva, Darshan Deshpande (Patronus AI), arXiv:2610.22708, date unknown (NeurIPS 2026 workshop listing), read scope: listing/search summary, discovered via the competitor inbox (title only, 2026-W48) then WebSearch this run.
+- **Discovered via**: feed (competitor-inbox harvester, title only), content via WebSearch.
+- **Evidence label**: incomplete access.
+- **Limits**: neither the NeurIPS listing nor the arXiv paper was opened directly (patronus.ai and arxiv.org both unreachable); the only numeric result found comes from a third-party aggregator whose methodology description disagrees with the primary listing.
+- **Relates to**: Resolves (in existence, not full detail) the "title-only, pending" item flagged in the 2026-11-30 run log; on-category for LayerLens's own "environment and world simulation" scope and open Q#6/#8.
+- **LayerLens relevance**: A candidate benchmark design to compare against for I-0008's ground-truth-establishment work; worth a primary-source read next run to resolve the methodology discrepancy before citing any specific number. Open #6, #8.
+- **Confidence**: Low (incomplete access, conflicting secondary numbers)
+- **Recheck after**: 2027-01-07 (~30 days, given the unresolved discrepancy).
+
+---
+
+### C-0225: Arize: Is the cheap model good enough? How to test a new model in your agent
+
+- **Statement**: Responding to a paper ("GVS5H") claiming a cheap model in a manager/worker loop closes the capability gap to frontier models, Arize tested the claim against its own agent: four configurations (Opus 5.5 single call as control; Qwen3.8 Flash single call; Qwen3.8 Flash with a "Ralph loop"; Qwen3.8 Flash with the GVS5H manager loop, both loops capped at 10 rounds), on 95 problems from the GVS5H set, with public tests after every worker round overriding a manager's premature "done" verdict. Reported result: Opus 5.5 and the Qwen3.8-Flash-plus-GVS5H-loop configuration had a similar pass rate, with the cheaper setup about two cents less per solve — but a 37-minute median latency for the loop vs. 21 seconds for Opus 5.5 alone, a gap that would fail the author's own stated 15-second-per-task goal outright.
+- **Source(s)**: "Arize: Is the cheap model good enough? How to test a new model in your agent," Jim Bennett, https://arize.com/blog/how-to-test-a-new-model-in-your-agent/, published 2026-11-05, read scope: WebSearch summary of the post's stated methodology/result (arize.com itself EGRESS_BLOCKED, as every prior run).
+- **Discovered via**: feed (competitor-inbox harvester), content via WebSearch.
+- **Evidence label**: anecdotal signal.
+- **Limits**: incomplete access (arize.com blocked); a single test on one agent/95 problems, not a controlled study; exact pass-rate percentages not retrieved.
+- **Relates to**: A concrete, vendor-run demonstration of exactly the caution F-0003/I-0004 already carries — cost and pass rate alone would make the cheap-loop configuration look like a clear win, while a ~100x latency difference would be invisible on a cost/accuracy-only view.
+- **LayerLens relevance**: Strengthens the case that "always show a tradeoff axis" (F-0003) should include latency alongside cost/reliability by default. Open #1, #9.
+- **Confidence**: Low-moderate (single vendor test, incomplete access)
+- **Recheck after**: 2027-03-07 (~90 days).
