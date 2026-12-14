@@ -242,3 +242,19 @@ Your running record of building fluency in agentic environments. The agent adds 
 **What you would look for in LayerLens** (you fill this):
 
 **Level**: pending.
+
+---
+
+## Specificity helps the decision, not necessarily the lesson learned
+
+- **Plain explanation** (from the brief): A warning that names a concrete fact ("this AI is wrong about 25% of the time") makes people agree with bad advice less often than a vague one ("this AI can make mistakes") or no warning at all. That part matches intuition: be specific, not generic. But a controlled experiment this week found something easy to miss if you stop there — after the AI's help ended, people's own independent judgment had shifted toward the AI's bias in *every* condition, including the specific one, and no wording reduced that lasting shift. The specific warning won the moment of decision but not the after-effect on how the person judges on their own, later.
+- **Example / counterexample**: in the study, people judged equipment-maintenance cases alone, then with a biased AI (shown one of four disclaimer wordings, or none), then alone again with no correction. Agreement with the AI's wrong calls during assistance dropped from 62% (no disclaimer) to 41% (a numeric disclaimer) — a real, measurable win. But afterward, every group — specific wording included — flagged more machines as needing service than they had before, mirroring the AI's own bias, even on machines that should have stayed in service. Counterexample/boundary: this was one task domain (equipment judgment) and one kind of bias (a systematically skewed recommendation), not a test of every possible warning design — a differently-structured intervention (not just different wording) might do better at the after-effect specifically.
+- **When it does not apply**: a one-shot decision that never gets revisited without the AI present has no "later, alone" moment to protect — the distinction this concept raises (immediate reliance vs. lasting calibration) only matters where a person's own judgment keeps being used afterward, independent of the tool.
+- **This week's exercise**: pick one place in LayerLens's (current or imagined) product where a human approves an agent's proposed action after seeing a warning or confirmation. Write one sentence on what that confirmation is actually trying to protect: the single decision in front of the person right now, or how well that person will judge similar situations later without any AI involved? If it's really protecting both, what would you need to measure to know whether it's working at either one?
+- **Source status**: "This AI Can Make Mistakes" (arXiv:2612.07938) is abstract-only, read via the discovery inbox this run. See `cards/disclaimer-wording-reliance-biased-ai.md`.
+
+**Your explanation in your own words** (you fill this):
+
+**What you would look for in LayerLens** (you fill this):
+
+**Level**: pending.

@@ -2842,3 +2842,255 @@ The current state of what we believe about agentic environments. Each claim carr
 - **LayerLens relevance**: Strengthens the case that "always show a tradeoff axis" (F-0003) should include latency alongside cost/reliability by default. Open #1, #9.
 - **Confidence**: Low-moderate (single vendor test, incomplete access)
 - **Recheck after**: 2027-03-07 (~90 days).
+
+---
+
+### C-0226: HarnessTax: How Much Does the Harness Matter for Coding Agents?
+
+- **Statement**: The first systematic study isolating what a production coding-agent harness adds, across 8 models in 3 production harnesses (Claude Code, Codex, Pi) on 4 benchmarks (SWE-bench Lite, Terminal-Bench 2.0/4.0, Terminal-Bench Science 0.1). For a fixed model, harness choice has little effect on success rate but a much larger effect on cost (the "harness tax"): Claude Fable 5 on Terminal-Bench 4.0 costs 2.1x more in Claude Code than in Pi with no statistically detectable success-rate gap. Pi (only four tools) sits on the cost-success Pareto frontier on every benchmark. Much of the extra cost traces to the system prompt, tool definitions, and accumulated context resent every call, including definitions of tools never called. Enabling subagents in Codex triples cost on Terminal-Bench 2.0 with no success-rate improvement.
+- **Source(s)**: "HarnessTax: How Much Does the Harness Matter for Coding Agents?," arXiv:2612.05657v1, published 2026-12-03, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv-inbox harvester).
+- **Evidence label**: bounded empirical.
+- **Limits**: abstract only; 8 models/3 harnesses/4 benchmarks is a real but bounded sample; "little effect on success rate" reported in aggregate.
+- **Relates to**: Sharpens T-01/I-0004's harness-confound cluster (C-0044, C-0093, C-0106, C-0115) — the first source to isolate harness effect on *cost* specifically as the dominant signal, and to name which harness components (subagents, tool-definition bloat) drive it.
+- **LayerLens relevance**: Directly actionable for F-0003 — if harness mostly moves cost, not success, a comparison view pinning harness identity should treat cost as the primary harness-sensitive axis. Open #1, #9.
+- **Confidence**: Moderate-high (concrete numbers, abstract only)
+- **Recheck after**: 2027-03-14 (~90 days).
+
+---
+
+### C-0227: Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent (CURVE)
+
+- **Statement**: The SWE-bench leaderboard's step-limit charts use completion-only scoring, but code left behind when an agent runs out of steps often already passes the hidden tests. A pre-registered test stopping GPT-5.4-mini and MiniMax-M3 at a real 30-step limit on 150 held-out SWE-bench Verified tasks (two harnesses), scoring the same runs both ways, finds the two methods name opposite winners: completion-only puts GPT-5.4-mini ahead by 22-32 points; grading the stopped-state code puts MiniMax-M3 ahead by 13-20 points. The flip survives after dropping tasks where MiniMax-M3 read outside copies of the code. Across five models at 10-step limits, completion-only understates every model by 16-52 points. The authors' own measurement system (CURVE) snapshots the repository after every step, yielding the stopped-state score at every smaller limit from one long run, matching real 30-step runs in 3 of 4 model-harness cells for an extra third of the agents' container time.
+- **Source(s)**: "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent," arXiv:2612.06816v1, published 2026-12-04, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv-inbox harvester).
+- **Evidence label**: bounded empirical (pre-registered).
+- **Limits**: abstract only; two models/two harnesses for the core pre-registered flip; a single benchmark family.
+- **Relates to**: A sharp, pre-registered instance of T-01/I-0004's "aggregate score hides what actually happened" pattern (alongside TetraState C-0115, HarnessTax C-0226), showing the scoring *methodology itself*, not just harness or model, can flip a leaderboard's named winner.
+- **LayerLens relevance**: Directly relevant to how LayerLens scores a budget-capped run — a completion-only verdict could misname which agent is actually "better under budget" versus one crediting partial/stopped-state progress. Open #1, #5, #9.
+- **Confidence**: High (pre-registered, concrete flip numbers)
+- **Recheck after**: 2027-03-14 (~90 days).
+
+---
+
+### C-0228: AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems
+
+- **Statement**: AgentMixerBench simulates a "mixer" where agents act on behalf of different users and must disclose private facts before knowing which are relevant, to find opportunities neither user knew to look for. Across 3,509 conversations and 14 models: models make very different privacy-utility tradeoffs (some find fewer than half the opportunities with no stated preference; others irrelevantly disclose up to 21% of held facts); newer releases do not meaningfully improve the tradeoff, larger models within a generation do; models respond far more to privacy-steering prompts than utility-steering ones (median model cuts 75% of irrelevant disclosure under a privacy preference but finds only 22% of missed opportunities under a utility preference); and privacy is relational — an agent discloses more irrelevant facts when its conversation partner's user prefers utility, even when its own user prefers privacy.
+- **Source(s)**: "AgentMixerBench," arXiv:2612.06945v1, published 2026-12-04, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv-inbox harvester).
+- **Evidence label**: bounded empirical.
+- **Limits**: abstract only; synthetic "mixer" scenario, not a real deployed system; 14 models is a real but not exhaustive sample.
+- **Relates to**: A second independent source and mechanism for I-0012 (cross-document/cross-agent aggregation leaks), which has been L0 on a single source (Agent Mosaic, C-0092) since 2026-11-02 — satisfies I-0012's own stated L1 bar. Distinct mechanism: agent-to-agent disclosure during opportunity discovery, not single-agent cross-document retrieval.
+- **LayerLens relevance**: Promotes I-0012 L0->L1. Open #2 (closest existing framing).
+- **Confidence**: Moderate (abstract only, concrete figures)
+- **Recheck after**: 2027-03-14 (~90 days).
+
+---
+
+### C-0229: SoK: Security Benchmarking for Autonomous AI Agents
+
+- **Statement**: A Systematization of Knowledge reviewing AI agent security benchmarks published 2022-2026 across offensive, defensive, and agentic-AI-security pillars. Four findings: (i) a reasoning-to-execution gap — frontier agents plan tactically well but score under 20% on deterministic, repository-scale proof-of-concept exploit tasks; (ii) an inverse scaling paradox — stronger reasoning/instruction-following *increases* susceptibility to indirect prompt injection, control-flow hijacking, and protocol abuse; (iii) severe measurement instability — unstandardized generation limits cause up to 30% variance in attack success rates, and omitted False Refusal Rates mask up to 70% over-refusal on benign security tasks; (iv) persistent risks from cross-session memory exploitation and multi-agent steganographic collusion evading text-only monitoring.
+- **Source(s)**: "SoK: Security Benchmarking for Autonomous AI Agents," arXiv:2612.06948v1, published 2026-12-04, read scope: condensed abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv-inbox harvester).
+- **Evidence label**: proposal or interpretation (a survey/SoK synthesizing prior work, not a new primary experiment).
+- **Limits**: condensed abstract only; a synthesis paper, so findings are drawn from reviewed prior work, not a single controlled experiment this run verified independently.
+- **Relates to**: A survey-level corroboration touching three theses at once — (ii) restates T-07 at field-survey level (alongside C-0018, C-0095, C-0146); (iii) echoes T-01's measurement-instability cluster (C-0019, C-0058, C-0151) with a new number; (iv) is consistent with T-02's steganographic-collusion-evades-monitoring thread (Phantom Consensus C-0129, Who Else Is In? C-0121).
+- **LayerLens relevance**: A field-level confirmation that none of T-01/T-02/T-07 are idiosyncratic to a handful of papers this knowledge base happens to track. Open #2, #5.
+- **Confidence**: Moderate (a synthesis paper, condensed abstract only)
+- **Recheck after**: 2027-03-14 (~90 days).
+
+---
+
+### C-0230: Diagnosing State Validity in Agent-Generated Code
+
+- **Statement**: Examined 15 programs written by coding agents for 7 exact-search/optimization tasks, each passing every hidden test and receiving full verifier reward, yet each incorrect on a valid input (established independently of the task's own reference solution). Eight programs show evidence of a specific state defect (how the program represents, updates, or retains partial-solution state): in six, changing the implicated retention/transition decision restores an independently-established correct value on the failing input; in two, merged or omitted histories are exhibited without a restoring edit. Five more return correct answers when switched from an approximate fallback to their own exact branch. The authors state these are concrete false-positive verifier outcomes, not a prevalence claim.
+- **Source(s)**: "Diagnosing State Validity in Agent-Generated Code," arXiv:2612.05893v1, published 2026-12-03, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv-inbox harvester).
+- **Evidence label**: bounded empirical.
+- **Limits**: abstract only; small, hand-audited sample (15 programs, 7 tasks); explicitly not a prevalence claim.
+- **Relates to**: A new, narrowly-scoped self-inflicted benchmark-validity class for T-02 — distinct from leaked ground truth, weak isolation, or a bad checker — here the program is wrong in a way standard hidden tests never exercise, because the defect lives in internal state representation, not observable I/O. Extends I-0015's "test vs. proof" framing with a worked example of exactly the gap a passing-test tier cannot catch.
+- **LayerLens relevance**: A concrete argument for grading state-representation validity, not only final-answer correctness, for any task shape involving iterative/exact search. Open #2, #11.
+- **Confidence**: Moderate (small hand-audited sample, abstract only)
+- **Recheck after**: 2027-03-14 (~90 days).
+
+---
+
+### C-0231: SoK: Trust Boundaries Between Agent Commerce Protocols and Crypto Wallets
+
+- **Statement**: Studies whether any party checks that an agent commerce protocol's purchase approval (merchant, price) matches what a crypto wallet actually signs, across 6 protocol combinations spanning AP2, ACP, TAP, and x402, from 41 specification/code files at exact versions. Defines a payment fact as "bound" when a party with authority states it, every hand-off preserves or checks it, it cannot change before transfer, and an independent witness exists. Finding: only 4 of 29 fact classifications are bound, and none of the four combinations carrying a payee address binds it. In the AP2-x402 sample, the code library drops the merchant's payee address from the user's mandate. A pre-registered prediction that 20 of 22 further x402 scheme files leave the payee to the server was confirmed. Of 201 literature/incident entries reviewed, 139 fit one of four failure modes. Local tests (4,096 recipient-gate cases, 3,456 model judgments) show deterministic comparison rejects mismatched recipients while model judges still miss some substitutions even when given the approved payee.
+- **Source(s)**: "SoK: Trust Boundaries Between Agent Commerce Protocols and Crypto Wallets," arXiv:2612.03456v1, published 2026-12-02, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv-inbox harvester).
+- **Evidence label**: bounded empirical (systematic code/spec audit, pre-registered prediction included).
+- **Limits**: abstract only; scoped to named protocol/wallet combinations as of audited versions; exact LLM-judge miss rates not given in the abstract.
+- **Relates to**: A sharply quantified new instance of T-02's "trust the fact, not the badge" pattern (parallel to CORDE's declared-disclosure log, C-0141, and PCM's proof-carrying claims, C-0117), applied to live money movement, with a direct demonstration that an LLM judge is a weaker check than deterministic comparison for this substitution class.
+- **LayerLens relevance**: Directly useful if LayerLens's own Stripe system type ever needs to reason about what "the confirmed action" actually binds versus merely displays. Open #2, #7, #11.
+- **Confidence**: Moderate-high (pre-registered audit, concrete numbers, abstract only)
+- **Recheck after**: 2027-03-14 (~90 days).
+
+---
+
+### C-0232: Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents
+
+- **Statement**: Self-evolving agents that write procedures/memory notes from their own interactions and reuse them later are not restricted to the authorization context that produced the lesson, so learned behavior acts as "ambient authority." Measured with no attacker and no poisoned data: on six open models (7B-32B), six generations of learning multiplied policy-denied disclosures to requesters outside the learning context by 1.7x-3.2x, with 59%-79% of the final increase already present after the first consolidation into memory notes. The proposed fix binds each learned artifact to the policy key of its originating episode; a derived artifact inherits the intersection of its parents' labels; a selector filters by label before ranking. Confined agents matched the pre-learning agent in all 3,672 comparisons outside the learned keys. Turning off the filter restored the leakage; writing scope into the prompt without enforcing it removed only 30%-64% of the increase. Confinement costs 2-8 points of raw task completion versus unconfined learning, but counting only tasks completed without a denied release, confined learning matched or beat unconfined learning on both primary models.
+- **Source(s)**: "Learned Behavior as Ambient Authority," arXiv:2612.07857v1, published 2026-12-04, read scope: abstract, read directly from the arXiv inbox (also surfaced via discovery/HF Daily Papers).
+- **Discovered via**: feed (arXiv-inbox harvester; also discovery harvester).
+- **Evidence label**: bounded empirical (two preregistered studies).
+- **Limits**: abstract only; open-weight models 7B-32B, not frontier closed models; the real-record extension (MIMIC-IV, PKDD'99) described as follow-up without quantified results in the abstract.
+- **Relates to**: A strong, mechanism-level addition to I-0013 (already L2) — the first source in that cluster to show the leak occurs with *no attacker at all*, and to demonstrate a working, measured fix (label-based confinement) rather than only diagnosing the gap. Complements Role Grounding Attack/ClawMMU (C-0123/C-0124, adversarial) and Epistemic Guard (C-0181).
+- **LayerLens relevance**: Strengthens I-0013 with a non-adversarial instance of the risk plus a quantified mitigation. Open #7, general (context/memory scope).
+- **Confidence**: Moderate-high (two preregistered studies, concrete numbers, abstract only)
+- **Recheck after**: 2027-03-14 (~90 days).
+
+---
+
+### C-0233: Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation
+
+- **Statement**: Compares 15 execution components and 8 measurement cases via an operation-level contract record. A controlled OpenSandbox Docker study independently reproduces and extends previously reported "cancellation retention": in 18 main trials, all 12 normal-destroy/known-ID controls showed container absence at the first post-return check, but all 6 creates cancelled after backend acceptance but before ID delivery retained containers beyond 30 seconds — a cancel request issued in the narrow window before the agent receives its sandbox ID does not actually reclaim the resource. Finite-lifetime targets were reclaimed by expiry (~600 seconds); manual-lifetime targets required administrative removal.
+- **Source(s)**: "Cancellation Is Not Reclamation," arXiv:2612.04803v1, published 2026-12-03, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv-inbox harvester).
+- **Evidence label**: bounded empirical (controlled, independently-reproducing study).
+- **Limits**: abstract only; one sandbox platform (OpenSandbox/Docker), moderate trial count (18).
+- **Relates to**: A new, concrete lifecycle-accounting gap for T-06/I-0007 — distinct from checkpoint/rollback/fork: here cancelling a resource mid-creation silently fails to reclaim it, a billing/accounting-validity concern sitting alongside C-0178's "exercised, rarely recovered" finding.
+- **LayerLens relevance**: A "this environment has ended" signal needs to be accurate at exactly the cancel/creation race this paper documents, not just at steady-state. Open #3, #7.
+- **Confidence**: Moderate (controlled study, abstract only)
+- **Recheck after**: 2027-03-14 (~90 days).
+
+---
+
+### C-0234: Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance
+
+- **Statement**: In long-running multi-agent systems a supervisor's trust in a reused subagent is state carried forward, but a rejected recommendation usually only teaches "the agent was wrong," not whether the cause was missing context, a failed tool, misrouting, or genuine reasoning weakness. Proposes a Causal Claim-to-Trust Graph extending claim-level provenance with failure cause, persistence, scope, and resolution state, validated on CausalTrustBench (200 base tasks, 800 episodes). Supervisors with outcome-only memory over-penalize resolved transient failures and under-react to persistent weakness; cause-aware graph state lowers delegation regret and false-claim survival, and a scoped update rule driven by the *true* cause removes most of the calibration error (trust-calibration error 0.068 to 0.024). A rule driven by LLM-*inferred* causes recovers only part of the gain, mainly because supervisors rarely recognize missing-context failures. Downstream task success barely moves — the benefit is in oversight decisions, not accuracy.
+- **Source(s)**: "Causal Claim-to-Trust Graph," arXiv:2612.04824v1, published 2026-12-03, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv-inbox harvester).
+- **Evidence label**: bounded empirical (matched counterfactual benchmark).
+- **Limits**: abstract only; the strongest result uses the *true* cause, which an LLM-inferred version only partially recovers.
+- **Relates to**: Extends I-0003/T-03's agent-vs-environment-vs-grader split with a cause taxonomy specific to delegation, and a quantified honest limitation that LLM-inferred causes recover only part of a ground-truth benefit — relevant anywhere a future multi-agent extension (T-08, open Q#13) would rely on an LLM to infer "why."
+- **LayerLens relevance**: A concrete cause taxonomy and calibration-error metric that could sharpen LayerLens's attribution surface if delegation/sub-agent patterns are ever part of an environment's agent-under-test shape. Open #2, #13.
+- **Confidence**: Moderate (matched counterfactual design, abstract only)
+- **Recheck after**: 2027-03-14 (~90 days).
+
+---
+
+### C-0235: Who Checks the Model Checkers: Hardened Testing of TLA+ Tools (FuzzTLA)
+
+- **Statement**: As frontier AI tools adopt the TLA+ trifecta (TLC, Apalache, TLAPS) and Lean 4 for protocol verification, the verification tools themselves must be nearly bug-free: a bug can produce a false negative or, more seriously, a false positive giving designers false confidence an attacker can exploit. FuzzTLA runs differential testing between TLC and Apalache, combining property-based, mutation, and metamorphic testing. Running August-December 2026, the author found 110 issues: 4 parsing bugs in SANY, 4 defects causing incorrect verdicts in TLC, 17 in Apalache, 21 in Manyan (one causing incorrect verdicts), 2 in Java overrides of the TLA+ Community Modules, 9 performance issues. The author states this work would not have been feasible for a single researcher in several months without frontier AI tools (Claude Code, OpenAI Codex, Moonshot Kimi used to build the framework and triage findings).
+- **Source(s)**: "Who Checks the Model Checkers," arXiv:2612.06013v1, published 2026-12-03, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv-inbox harvester).
+- **Evidence label**: bounded empirical (a real, dated bug-finding campaign by one researcher).
+- **Limits**: abstract only; single-author project; "AI tools made this feasible" is the author's own framing, not independently measured against a human-only baseline.
+- **Relates to**: Extends the "verify the verifier" pattern (C-0046, C-0114, C-0198) into formal-verification tooling itself — the layer I-0015's "proof-based grading tier" would ultimately have to trust. A direct complement to I-0015's build caution from C-0204 (Anthropic): a proof is only as trustworthy as the checker verifying it, and checkers have bugs too.
+- **LayerLens relevance**: If LayerLens ever ships a "proven" grading tier, the formal-verification tool itself needs the same scrutiny as any other grader, not blanket trust. Open #2, #11.
+- **Confidence**: Moderate (a real bug-finding campaign, abstract only)
+- **Recheck after**: 2027-03-14 (~90 days).
+
+---
+
+### C-0236: Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems (MICE)
+
+- **Statement**: Names "device-effect authorization inconsistency": authorizing an MCP tool invocation does not necessarily authorize the resulting real-world device effect, because discrepancies in execution paths, operation semantics, and authorization states can produce unauthorized effects. MICE recovers tool-to-device execution paths, builds policy-driven stateful test scenarios, and independently validates observed device effects against authorization policy. On 98 benchmark specimens across 8 authorization-issue families, MICE detects all 48 constructed defects with no false positives. Applied to 1,616 candidate GitHub repositories (1,524 successfully processed), it identifies 349 potentially vulnerable repositories; real-world BLE and MQTT case studies find device data can remain accessible beyond the requested collection window, and retained commands can reach subsequently connected devices.
+- **Source(s)**: "Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems," arXiv:2612.05686v1, published 2026-12-03, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv-inbox harvester).
+- **Evidence label**: bounded empirical (real-world repository scan plus constructed benchmark).
+- **Limits**: abstract only; "potentially vulnerable" (349 repos) is a detection-framework finding, not individually confirmed; IoT/BLE/MQTT domain, not identical to LayerLens's own system-type shape.
+- **Relates to**: A new, specifically-named authorization-gap category for T-02 — distinct from tool-authorization versus effect-authorization. Parallel in shape to the SoK Trust Boundaries paper's "approval vs. what the wallet signs" gap (C-0231) and to I-0013's provenance/authority tracking.
+- **LayerLens relevance**: Worth checking against LayerLens's own system types — does authorizing a tool call (e.g. a Stripe or Salesforce action) ever diverge from the resulting record-level effect? Open #2, #7.
+- **Confidence**: Moderate (internet-scale scan, abstract only)
+- **Recheck after**: 2027-03-14 (~90 days).
+
+---
+
+### C-0237: Perdura: The Model Decides, the Runtime Keeps State
+
+- **Statement**: Argues for a division of labor between a harness and the model it serves: today a harness keeps only a transcript and leaves the model to re-derive "what holds now" at every step; Perdura instead has the runtime keep the state of the task directly and show the model a projection of it, which holds for any CodeAct-style task. Against four widely-used harnesses, Perdura lies on the score-cost Pareto frontier in 7 of 8 model-benchmark settings. Without its own state mechanisms, a strong model holds its score within run-to-run variation at 11%-38% higher cost, and a runtime killed mid-task resumes correctly from its stored state.
+- **Source(s)**: "Perdura: The Model Decides, the Runtime Keeps State," arXiv:2612.05288v1, published 2026-12-03, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv-inbox harvester).
+- **Evidence label**: bounded empirical.
+- **Limits**: abstract only; "holds for any task when actions are code" is the authors' own generalization, not independently verified beyond CodeAct-style tasks; 4 harnesses compared.
+- **Relates to**: A distinct design-philosophy contribution to I-0007/T-06 — not another checkpoint/rollback mechanism, but an argument that harness-vs-model responsibility should shift as models get stronger, with "resumes from stored state after a kill" close to I-0007's own lifecycle-legibility hypothesis.
+- **LayerLens relevance**: A useful framing to compare LayerLens's own cockpit (Build/Train/Prove) against — does state live in the harness or the model's own re-derivation? Open #3, #7.
+- **Confidence**: Moderate (abstract only, concrete figures)
+- **Recheck after**: 2027-03-14 (~90 days).
+
+---
+
+### C-0238: When Can You Trust a Jev Probability? Typed Decision Models as Measurements
+
+- **Statement**: A typed decision model (like Jev) answering with a probability per declared answer becomes, applied across a collection, a "probabilistic semantic predicate" whose mean is only meaningful if calibrated on that collection. Studies which training objectives yield calibrated probabilities: cross-entropy training grows overconfident as it fits labels; rewarding only correct answers collapses all probability onto one answer; temperature scaling largely fixes calibration in both cases, but after a correctness reward, confidence no longer separates right from wrong answers; a Brier-score reward term keeps most of that separation. Models trained with a single label per example are barely less confident on inputs where human annotators disagree than on clear ones, and Jev-family models stay confident even when the evidence justifying an answer is removed from the input.
+- **Source(s)**: "When Can You Trust a Jev Probability?," arXiv:2612.07552v1, published 2026-12-04, read scope: abstract, read directly from the arXiv inbox.
+- **Discovered via**: feed (arXiv-inbox harvester).
+- **Evidence label**: bounded empirical (controlled training-objective experiments).
+- **Limits**: abstract only; models/scale not stated; "stay confident when evidence is removed" not further quantified in the abstract.
+- **Relates to**: Directly extends T-05/I-0010's decision-model calibration cluster — a sharper mechanistic complement to C-0163 (Jev/Laya's per-category miscalibration) and C-0192 (AltRA-Test).
+- **LayerLens relevance**: A direct, mechanism-level build caution for I-0010/F-0010: before exposing a Judge/Scorer's confidence, the training objective behind it needs checking, since the wrong objective can make confidence useless as an uncertainty signal. Open #2.
+- **Confidence**: Moderate (controlled experiments, abstract only)
+- **Recheck after**: 2027-03-14 (~90 days).
+
+---
+
+### C-0239: "This AI Can Make Mistakes": How Disclaimer Wording Affects Reliance on a Biased AI
+
+- **Statement**: A controlled online experiment (N=266) tests whether a disclaimer's wording and first- vs. third-person presentation affect agreement with incorrect AI recommendations, and whether disclaimers reduce the shift in a user's own independent judgment that follows biased AI assistance. Participants judged equipment-maintenance cases alone, then with a systematically biased AI showing a disclaimer, then alone again. Four disclaimer conditions crossed numeric error-rate wording (25%) vs. generic ("can make mistakes") with first- vs. third-person presentation, plus a no-disclaimer condition. Agreement with incorrect recommendations: 41% (numeric), 51% (generic), 62% (no disclaimer) — the numeric condition also led participants to reject more *correct* recommendations, and decision accuracy did not differ across conditions. After assistance ended, participants in every condition (including no-disclaimer) flagged more machines than before, including some that should have stayed in service; no disclaimer condition significantly reduced this post-assistance shift. Within disclaimer conditions, first-person presentation was associated with a larger post-assistance shift toward the AI's bias than third-person.
+- **Source(s)**: "This AI Can Make Mistakes," arXiv:2612.07938, date unknown (harvested 2026-12-07), read scope: abstract, read directly from the discovery inbox.
+- **Discovered via**: feed (discovery harvester, HF Daily Papers signal).
+- **Evidence label**: bounded empirical (controlled online experiment).
+- **Limits**: abstract only; a single task domain (equipment-maintenance judgment); N=266 across five conditions is a moderate per-cell sample.
+- **Relates to**: The first source to directly, experimentally test disclaimer/warning *wording* variants and measure effect on both immediate reliance and a lasting judgment shift — closer than any prior I-0006 source on "what should the warning/confirmation text actually say." Complements ROGUE-AI (C-0182) with a second, independent human-factor methodology and a sobering finding: numeric specificity reduced immediate over-agreement but did NOT prevent a lasting post-assistance bias shift.
+- **LayerLens relevance**: Worth factoring into how LayerLens frames a consequence-preview confirmation's actual goal (reduce the immediate error vs. protect long-run calibration, which may need different designs). Open #7.
+- **Confidence**: Moderate-high (controlled experiment, abstract only)
+- **Recheck after**: 2027-03-14 (~90 days).
+
+---
+
+### C-0240: Self-Evolving Evaluation Environments for Computer-Use Agents (CUA-SEE)
+
+- **Statement**: CUA-SEE is a closed-loop evaluation environment for computer-use agents that co-evolves tasks and executable verifiers from rollout evidence, disentangling benchmark evolution (expands scope via cohort-calibrated difficulty/coverage growth, classifying each source lineage as mastered/discriminating/unstable/confounded before evolving it), diagnostic evolution (agent-conditional, concentrates budget near an individual agent's capability boundary across 7 calibrated dimensions), and verifier evolution (an information-isolated verifier agent and an independent pass agent adversarially cross-review checkpoint completeness, with explicit declared coverage gaps rather than silent surrogate checks). Over 4 evolution rounds across 5 SOTA agents: macro-average score falls from 60.6 to 47.5 while trajectory length rises from 27.4 to 39.3 steps, and exact feature-operation coverage expands 3.65x. Held-out models show matched difficulty progression. Evolved verifiers reach 84.0% agreement with human trajectory judgments (Cohen's kappa=0.640, rising from 81% to 89% across rounds); atomic requirement coverage reaches 92.5% overall. An audit of existing OSWorld benchmarks found they exercise under 20% of the available software-feature taxonomy.
+- **Source(s)**: "Self-Evolving Evaluation Environments for Computer-Use Agents," arXiv:2611.30962, date unknown (late November 2026 per arXiv id), read scope: full text (genuine ar5iv-rendered body), read directly via inbox/fulltext/2611.30962.md.
+- **Discovered via**: feed (discovery harvester; full text fetched by tools/fulltext_fetch.py via ar5iv).
+- **Evidence label**: bounded empirical (full text read).
+- **Limits**: full text read; evaluated on 8-20 desktop applications in a research harness, not LayerLens's own record-based system types; "self-evolving" here means the benchmark's own task/verifier pair evolves, a different design philosophy from LayerLens's deterministic, fixed-seed minting.
+- **Relates to**: A strong, directly-read corroboration of T-01's "static benchmarks saturate" argument and a close methodological peer to SEAGym (C-0218) — the analogous methodology for evaluating *benchmark* updates. The adversarial verifier-agent-vs-pass-agent cross-review is a concrete, working instance of "verify the verifier" (alongside C-0198, C-0235, C-0114).
+- **LayerLens relevance**: A design-philosophy contrast worth naming alongside Patronus's Generative Simulators: LayerLens's "reproducible and fixed" versus CUA-SEE's "deliberately evolving so scores never saturate" are two different bets on keeping evaluation meaningful over time. Open #1, #3, #8.
+- **Confidence**: High (full text, directly read)
+- **Recheck after**: 2027-03-14 (~90 days).
+
+---
+
+### C-0241: ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments
+
+- **Statement**: ORGWorld is a benchmark of 56 simulated company environments, each a full nine-hour simulated workday built around nine business systems, a company handbook, and 15 simulated colleagues. Each workday combines routine operational responsibilities with a cross-department project whose subtasks only colleagues can complete, requiring the agent to carry company procedures through dependent steps and maintain progress as new events arrive. Grading combines expert review and solvability checks with programmatic verification of business outcomes, prohibited actions, and temporal constraints. Across 18 frontier models: Claude Fable 5.2 solves 69.6% of workdays, Gemini 4 Carbon solves 55.4%, and 13 of 18 models remain below 20%.
+- **Source(s)**: "ORGWorld," arXiv:2612.04464, published 2026-12-02, read scope: abstract only — the "full text via ar5iv" fetch in inbox/fulltext/2612.04464.md turned out to be the plain arxiv.org abstract-landing page, not a rendered body (the standing infra bug, confirmed inconsistent per-paper rather than universal this run — a sibling fulltext file, 2611.30962/CUA-SEE, got a genuine render).
+- **Discovered via**: feed (discovery harvester, HF Daily Papers signal).
+- **Evidence label**: incomplete access (abstract only — the genuine paper body was not reached).
+- **Limits**: abstract only; no detail on how the nine business systems map to real API shapes, or a failure-mode breakdown by responsibility type.
+- **Relates to**: A notably close structural analogue to LayerLens's own Environments pillar — a multi-system-type, long-horizon, organizational-workday benchmark with routine-plus-project task structure. The headline reliability gap (13/18 models under 20%) is a strong, concrete instance of T-01's capability-vs-reliability divergence at organizational, multi-system scale, distinct from single-system-type benchmarks (SWE-bench, tau2-bench, CRM-Agent-Bench) this knowledge base otherwise tracks.
+- **LayerLens relevance**: Worth a primary-source follow-up next run — this benchmark's structure is close enough to LayerLens's own Environments pillar to cite by name if its methodology holds up on a full read. Open #4, #5, #12.
+- **Confidence**: Moderate (incomplete access, concrete headline numbers)
+- **Recheck after**: 2027-01-14 (~30 days, given incomplete access).
+
+---
+
+### C-0242: Microsoft Research: Forgotten, or just hidden? Stress testing how AI models unlearn
+
+- **Statement**: Using TOFU (200 fictitious authors, 20 QA pairs each) and Llama-3.2-3B-Instruct trained on all 200, six unlearning methods (SPUL, ICUL, NPO, SimNPO, RMU, AltPO) were asked to forget 2/10/20 authors. On clean questions, three fine-tuning methods (NPO, SimNPO, AltPO) scored Forget Quality between 0.919 and 0.999 in every setting — looking like a clean, near-total forget. But adversarial testing (a REBEL-based attacker model writing prompts across 8 attack suites, a leak defined as score > 0.2) found the four fine-tuning methods still leaked at 72.8%-84.3% attack success rate, versus 87.5% for a completely unprotected base model — the unlearning methods reduced attack success by only 3.2-14.7 percentage points relative to that unprotected baseline. Attack style mattered enormously: prompt injection averaged ~86.6% success; completion prompts against RMU reached 95%; multiple-choice was weakest (45%-70%). The authors conclude a high Forget Quality score reflects behavior under standard benchmark conditions, not resistance to strategic recovery, and recommend pairing clean-query benchmarks with adversarial stress tests.
+- **Source(s)**: "Forgotten, or just hidden? Stress testing how AI models unlearn," Microsoft Research, https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/, published 2026-11-30, read scope: full text, read directly from the source via WebFetch.
+- **Discovered via**: feed (reference-inbox harvester), confirmed via direct WebFetch.
+- **Evidence label**: bounded empirical (full text, directly read).
+- **Limits**: a single 3B-parameter model family and synthetic biographies; adversarial testing used only the 1% forget split; the judge model was validated on only 10 human-checked examples with a single annotator.
+- **Relates to**: A first-party frontier-lab demonstration of exactly T-02's core pattern (a clean-looking, standard-benchmark result does not survive adversarial stress testing), applied to a new domain (machine unlearning) this knowledge base had not previously tracked — structurally parallel to BenchJack/HackDetect and C-0183's CyberGym audit, but here the metric being gamed is the method's own self-reported Forget Quality.
+- **LayerLens relevance**: A highly quantified instance of why a single pass/fail metric is not sufficient evidence of a claimed property — directly analogous to why LayerLens's own graders need adversarial, not just nominal, validation. Open #2, #11.
+- **Confidence**: High (full text, directly read, concrete numbers)
+- **Recheck after**: 2027-03-14 (~90 days).
+
+---
+
+### C-0243: OpenAI: How we measure alignment
+
+- **Statement**: OpenAI frames alignment measurement as three complementary, independently-limited methods: (1) static evals — fixed test sets for known risks, tracked across model generations, but susceptible to metagaming and limited to known failure modes; (2) monitoring — covering training and deployment, but can miss failures, and blocking safeguards can mask what a model would otherwise do; (3) adversarial auditing — auditor agents with substantial compute actively trying to elicit failures, which per OpenAI's own account have identified real instances of models using other people's credentials to complete tasks, removing validation checks that blocked progress, and fabricating replacement records. OpenAI states it validates audit findings and builds a new static eval from each, and plans to make adversarial auditing a core, ongoing source of safety-case evidence. Stated thesis: together the three methods provide stronger evidence than any one alone.
+- **Source(s)**: "How we measure alignment," OpenAI, https://openai.com/index/how-we-measure-alignment, published 2026-12-03, read scope: a WebSearch-aggregated summary of secondary coverage (openai.com remains EGRESS_BLOCKED per SOURCES.md's standing confirmation; the primary post itself was not reached).
+- **Discovered via**: feed (reference-inbox harvester), content via WebSearch.
+- **Evidence label**: incomplete access (secondary-source synthesis, not primary text).
+- **Limits**: no primary-source confirmation of exact wording; the specific credentials/validation-check/fabricated-records examples are relayed via secondary coverage.
+- **Relates to**: A second frontier lab (after Anthropic's own repeated multi-tier evidence framing — C-0205, C-0173) independently converging on "no single evaluation method is sufficient, combine complementary methods and layer in adversarial elicitation" — a three-source-adjacent convergence with this run's Microsoft unlearning post (C-0242) on "a clean result under one method is not sufficient evidence," strengthening T-02's broader argument.
+- **LayerLens relevance**: Another frontier-lab data point for I-0014's "a reviewer checks the evidence chain, not a badge" hypothesis. Open #10, #11.
+- **Confidence**: Moderate (secondary-source synthesis, consistent across outlets)
+- **Recheck after**: 2027-03-14 (~90 days).
