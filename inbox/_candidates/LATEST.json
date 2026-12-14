@@ -6,7 +6,7 @@
     "link": "https://arxiv.org/abs/2605.26457",
     "rank": 0,
     "signal_kind": "citations",
-    "signal": 8,
+    "signal": 9,
     "sources": [
       "openalex"
     ]
@@ -24,15 +24,39 @@
     ]
   },
   {
-    "id": "2611.30962",
-    "arxiv_id": "2611.30962",
-    "title": "Self-Evolving Evaluation Environments for Computer-Use Agents",
-    "link": "https://arxiv.org/abs/2611.30962",
+    "id": "2604.18240",
+    "arxiv_id": "2604.18240",
+    "title": "AJ-Bench: Benchmarking Agent-as-a-Judge for Environment-Aware Evaluation",
+    "link": "https://arxiv.org/abs/2604.18240",
     "rank": 2,
     "signal_kind": "citations",
-    "signal": 0,
+    "signal": 23,
     "sources": [
       "openalex"
+    ]
+  },
+  {
+    "id": "2612.12533",
+    "arxiv_id": "2612.12533",
+    "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+    "link": "https://arxiv.org/abs/2612.12533",
+    "rank": 3,
+    "signal_kind": "upvotes",
+    "signal": 6,
+    "sources": [
+      "hf-daily"
+    ]
+  },
+  {
+    "id": "2612.16826",
+    "arxiv_id": "2612.16826",
+    "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+    "link": "https://arxiv.org/abs/2612.16826",
+    "rank": 4,
+    "signal_kind": "upvotes",
+    "signal": 2,
+    "sources": [
+      "hf-daily"
     ]
   },
   {
@@ -40,36 +64,23 @@
     "arxiv_id": null,
     "title": "Harbor: A framework for evaluating and optimizing agents and models in container environments",
     "link": "https://doi.org/10.5281/zenodo.20953922",
-    "rank": 3,
+    "rank": 5,
     "signal_kind": "citations",
-    "signal": 159,
+    "signal": 162,
     "sources": [
       "openalex"
     ]
   },
   {
-    "id": "2612.04464",
-    "arxiv_id": "2612.04464",
-    "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-    "link": "https://arxiv.org/abs/2612.04464",
-    "rank": 4,
+    "id": "2612.16318",
+    "arxiv_id": "2612.16318",
+    "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+    "link": "https://arxiv.org/abs/2612.16318",
+    "rank": 6,
     "signal_kind": "upvotes",
-    "signal": 76,
+    "signal": 126,
     "sources": [
       "hf-daily"
-    ]
-  },
-  {
-    "id": "2612.07890",
-    "arxiv_id": "2612.07890",
-    "title": "CodeV: Taming Video Generation via Agentic Coding",
-    "link": "https://arxiv.org/abs/2612.07890",
-    "rank": 5,
-    "signal_kind": "upvotes",
-    "signal": 36,
-    "sources": [
-      "hf-daily",
-      "arxiv"
     ]
   },
   {
@@ -77,7 +88,7 @@
     "arxiv_id": "2606.17546",
     "title": "SEAGym: An Evaluation Environment for Self-Evolving LLM Agents",
     "link": "https://arxiv.org/abs/2606.17546",
-    "rank": 6,
+    "rank": 7,
     "signal_kind": "citations",
     "signal": 28,
     "sources": [
@@ -85,11 +96,23 @@
     ]
   },
   {
+    "id": "2612.18769",
+    "arxiv_id": "2612.18769",
+    "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+    "link": "https://arxiv.org/abs/2612.18769",
+    "rank": 8,
+    "signal_kind": "upvotes",
+    "signal": 15,
+    "sources": [
+      "hf-daily"
+    ]
+  },
+  {
     "id": "https://openalex.org/W2515952734",
     "arxiv_id": null,
     "title": "Simulation environment for algorithms and agents evaluation.",
     "link": "https://doi.org/10.14201/adcaij2015438796",
-    "rank": 7,
+    "rank": 9,
     "signal_kind": "citations",
     "signal": 14,
     "sources": [
@@ -101,9 +124,9 @@
     "arxiv_id": null,
     "title": "Simulations for Evaluating Electronic Markets \u2014 An Agent-Based Environment",
     "link": "https://doi.org/10.1109/saintw.2005.1620057",
-    "rank": 8,
+    "rank": 10,
     "signal_kind": "citations",
-    "signal": 7,
+    "signal": 8,
     "sources": [
       "openalex"
     ]
@@ -113,7 +136,7 @@
     "arxiv_id": "2506.00739",
     "title": "DefenderBench: A Toolkit for Evaluating Language Agents in Cybersecurity Environments",
     "link": "https://arxiv.org/abs/2506.00739",
-    "rank": 9,
+    "rank": 11,
     "signal_kind": "citations",
     "signal": 7,
     "sources": [
@@ -121,11 +144,35 @@
     ]
   },
   {
+    "id": "2612.17342",
+    "arxiv_id": "2612.17342",
+    "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+    "link": "https://arxiv.org/abs/2612.17342",
+    "rank": 12,
+    "signal_kind": "upvotes",
+    "signal": 4,
+    "sources": [
+      "hf-daily"
+    ]
+  },
+  {
+    "id": "2612.18043",
+    "arxiv_id": "2612.18043",
+    "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+    "link": "https://arxiv.org/abs/2612.18043",
+    "rank": 13,
+    "signal_kind": "upvotes",
+    "signal": 2,
+    "sources": [
+      "hf-daily"
+    ]
+  },
+  {
     "id": "2610.34878",
     "arxiv_id": "2610.34878",
     "title": "ClinVerse: A Realistic Multi-Agent Diagnostic Environment for Training and Evaluating Medical Agents",
     "link": "https://arxiv.org/abs/2610.34878",
-    "rank": 10,
+    "rank": 14,
     "signal_kind": "citations",
     "signal": 1,
     "sources": [
@@ -133,13 +180,37 @@
     ]
   },
   {
+    "id": "2612.19026",
+    "arxiv_id": "2612.19026",
+    "title": "A$\u03c4$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+    "link": "https://arxiv.org/abs/2612.19026",
+    "rank": 15,
+    "signal_kind": "recency",
+    "signal": 0,
+    "sources": [
+      "arxiv"
+    ]
+  },
+  {
+    "id": "2612.18928",
+    "arxiv_id": "2612.18928",
+    "title": "Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges",
+    "link": "https://arxiv.org/abs/2612.18928",
+    "rank": 16,
+    "signal_kind": "recency",
+    "signal": 0,
+    "sources": [
+      "arxiv"
+    ]
+  },
+  {
     "id": "1207.4708",
     "arxiv_id": "1207.4708",
     "title": "The Arcade Learning Environment: An Evaluation Platform for General Agents",
     "link": "https://arxiv.org/abs/1207.4708",
-    "rank": 11,
+    "rank": 17,
     "signal_kind": "citations",
-    "signal": 3780,
+    "signal": 3750,
     "sources": [
       "openalex"
     ]
@@ -149,9 +220,9 @@
     "arxiv_id": "2506.07982",
     "title": "$\u03c4^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
     "link": "https://arxiv.org/abs/2506.07982",
-    "rank": 12,
+    "rank": 18,
     "signal_kind": "citations",
-    "signal": 998,
+    "signal": 1017,
     "sources": [
       "openalex"
     ]
@@ -161,11 +232,23 @@
     "arxiv_id": "1709.06009",
     "title": "Revisiting the Arcade Learning Environment: Evaluation Protocols and Open Problems for General Agents",
     "link": "https://arxiv.org/abs/1709.06009",
-    "rank": 13,
+    "rank": 19,
     "signal_kind": "citations",
-    "signal": 698,
+    "signal": 705,
     "sources": [
       "openalex"
+    ]
+  },
+  {
+    "id": "2612.17072",
+    "arxiv_id": "2612.17072",
+    "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "link": "https://arxiv.org/abs/2612.17072",
+    "rank": 20,
+    "signal_kind": "upvotes",
+    "signal": 65,
+    "sources": [
+      "hf-daily"
     ]
   },
   {
@@ -173,9 +256,9 @@
     "arxiv_id": null,
     "title": "An application perspective evaluation of multi-agent system in versatile environments",
     "link": "https://doi.org/10.1016/j.eswa.2010.07.047",
-    "rank": 14,
+    "rank": 21,
     "signal_kind": "citations",
-    "signal": 54,
+    "signal": 55,
     "sources": [
       "openalex"
     ]
@@ -185,9 +268,9 @@
     "arxiv_id": "2605.02240",
     "title": "PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments",
     "link": "https://arxiv.org/abs/2605.02240",
-    "rank": 15,
+    "rank": 22,
     "signal_kind": "citations",
-    "signal": 37,
+    "signal": 38,
     "sources": [
       "openalex"
     ]
@@ -197,7 +280,7 @@
     "arxiv_id": null,
     "title": "Farm: A Scalable Environment for Multi-agent Development and Evaluation",
     "link": "https://doi.org/10.1007/978-3-540-24625-1_13",
-    "rank": 16,
+    "rank": 23,
     "signal_kind": "citations",
     "signal": 36,
     "sources": [
@@ -205,99 +288,15 @@
     ]
   },
   {
-    "id": "2612.07271",
-    "arxiv_id": "2612.07271",
-    "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
-    "link": "https://arxiv.org/abs/2612.07271",
-    "rank": 17,
-    "signal_kind": "upvotes",
-    "signal": 16,
-    "sources": [
-      "hf-daily"
-    ]
-  },
-  {
-    "id": "2612.02298",
-    "arxiv_id": "2612.02298",
-    "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
-    "link": "https://arxiv.org/abs/2612.02298",
-    "rank": 18,
-    "signal_kind": "upvotes",
-    "signal": 11,
-    "sources": [
-      "hf-daily"
-    ]
-  },
-  {
-    "id": "2612.03336",
-    "arxiv_id": "2612.03336",
-    "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
-    "link": "https://arxiv.org/abs/2612.03336",
-    "rank": 19,
-    "signal_kind": "upvotes",
-    "signal": 8,
-    "sources": [
-      "hf-daily"
-    ]
-  },
-  {
-    "id": "2209.10958",
-    "arxiv_id": "2209.10958",
-    "title": "Developing, evaluating and scaling learning agents in multi-agent environments",
-    "link": "https://arxiv.org/abs/2209.10958",
-    "rank": 20,
-    "signal_kind": "citations",
-    "signal": 7,
-    "sources": [
-      "openalex"
-    ]
-  },
-  {
-    "id": "https://openalex.org/W2382262855",
-    "arxiv_id": null,
-    "title": "Implementation of Agent's Environment Evaluation Model in Intelligent Report System",
-    "link": "https://openalex.org/W2382262855",
-    "rank": 21,
-    "signal_kind": "citations",
-    "signal": 0,
-    "sources": [
-      "openalex"
-    ]
-  },
-  {
-    "id": "https://openalex.org/W2219068168",
-    "arxiv_id": null,
-    "title": "Evaluating Reputation of Agents in E-commerce Multi-Agent Environments",
-    "link": "https://openalex.org/W2219068168",
-    "rank": 22,
-    "signal_kind": "citations",
-    "signal": 0,
-    "sources": [
-      "openalex"
-    ]
-  },
-  {
-    "id": "https://openalex.org/W2374052397",
-    "arxiv_id": null,
-    "title": "A Simulation Environment for Performance Evaluation of Mobile Agents",
-    "link": "https://openalex.org/W2374052397",
-    "rank": 23,
-    "signal_kind": "citations",
-    "signal": 0,
-    "sources": [
-      "openalex"
-    ]
-  },
-  {
-    "id": "2612.07937",
-    "arxiv_id": "2612.07937",
-    "title": "The Representation-Performance Gap: Evaluating Adaptive Internal Representations in Dynamic Multi-Agent Task Allocation",
-    "link": "https://arxiv.org/abs/2612.07937",
+    "id": "2612.18226",
+    "arxiv_id": "2612.18226",
+    "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+    "link": "https://arxiv.org/abs/2612.18226",
     "rank": 24,
-    "signal_kind": "recency",
-    "signal": 0,
+    "signal_kind": "upvotes",
+    "signal": 19,
     "sources": [
-      "arxiv"
+      "hf-daily"
     ]
   }
 ]
