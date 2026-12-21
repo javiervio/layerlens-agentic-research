@@ -1,4 +1,4 @@
-# Competitor / team harvest 2026-W51 (fetched 2026-12-14)
+# Competitor / team harvest 2026-W52 (fetched 2026-12-21)
 
 Recent posts from competitor and reference-team blogs, pulled from their RSS/Atom feeds by a GitHub Actions runner (the cloud research sandbox cannot reach these directly). Read this alongside inbox/arxiv/. Sources with no feed are listed so you cover them via WebSearch and log the gap honestly.
 
@@ -19,10 +19,18 @@ Recent posts from competitor and reference-team blogs, pulled from their RSS/Ato
 - Langfuse: 6 posts via https://langfuse.com/sitemap.xml (sitemap fallback; titles fetched per page)
 - Vals AI: NO FEED OR SITEMAP FOUND (cover via WebSearch; home https://www.vals.ai)
 - Daytona: 6 posts via https://www.daytona.io/rss.xml
-- Runloop: 6 posts via https://www.runloop.ai/sitemap.xml (sitemap fallback; titles fetched per page)
+- Runloop: NO FEED OR SITEMAP FOUND (cover via WebSearch; home https://www.runloop.ai/blog)
 
 ## Braintrust
 Source: https://www.braintrust.dev/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://www.braintrust.dev/blog
+
+### Keep investigations going with query burst
+- date: 2026-12-17
+- link: https://www.braintrust.dev/blog/query-burst
+
+### Evaluating voice agents
+- date: 2026-12-15
+- link: https://www.braintrust.dev/blog/evaluating-voice-agents
 
 ### The bitter lesson of trace storage
 - date: 2026-12-14
@@ -40,22 +48,32 @@ Source: https://www.braintrust.dev/sitemap.xml (sitemap fallback; titles fetched
 - date: 2026-12-09
 - link: https://www.braintrust.dev/blog/loop-in-slack
 
-### Find Patterns in all your observability data
-- date: 2026-12-02
-- link: https://www.braintrust.dev/blog/patterns-external-sources
-
-### Why we measure cost per task in agent observability
-- date: 2026-11-30
-- link: https://www.braintrust.dev/blog/optimizing-cost-per-task-in-our-mcp
-
 ## Arize
 Source: https://arize.com/blog/feed/ | Home: https://arize.com/blog/
 
+### How Air Canada evaluates AI agents without an existing benchmark
+- date: Fri, 18 Dec 2026
+- link: https://arize.com/blog/air-canada-ai-agent-evaluation/
+
+Building an AI agent for a specialized business task comes with a challenge: how do you know whether it’s actually getting better when there’s no public benchmark to test against? Engineers can update prompts, change models, or adjust an agent’s workflow in minutes. But without a reliable way to evaluate those changes, it’s hard to…
+The post How Air Canada evaluates AI agents without an existing benchmark appeared first on Arize AI.
+### The evolution of the internals of coding agent harnesses
+- date: Fri, 18 Dec 2026
+- link: https://arize.com/blog/the-evolution-of-the-internals-of-coding-agent-harnesses/
+
+How the OpenCode, Codex and Mistral Vibe coding agent harnesses have changed as models got better, what research projects like Freehand and HarnessMinusMinus suggest comes next, and best practices for building your own harness.
+The post The evolution of the internals of coding agent harnesses appeared first on Arize AI.
+### How Wise is making AI agents more autonomous while keeping payments secure
+- date: Wed, 16 Dec 2026
+- link: https://arize.com/blog/wise-autonomous-ai-agents-payments-security/
+
+We all know the routine with coding agents. The agent wants to read a file, so you approve. It wants to run a command, so you approve. It wants to use another tool, so you approve again. Now imagine going through that same process when you ask an agent to pay your suppliers. What was…
+The post How Wise is making AI agents more autonomous while keeping payments secure appeared first on Arize AI.
 ### Lens: See how people interact with your agent
 - date: Thu, 10 Dec 2026
 - link: https://arize.com/blog/lens-see-how-people-interact-with-your-agent/
 
-Lens is a new managed agent in Arize AX. It reads your production sessions, groups them into categories, and shows what people use your agent for and what's changing.
+Lens is a new managed agent in Arize AX. It reads your production sessions, groups them into categories, and shows what people use your agent for and what’s changing.
 The post Lens: See how people interact with your agent appeared first on Arize AI.
 ### The case for eval-driven CI/CD
 - date: Tue, 08 Dec 2026
@@ -69,27 +87,24 @@ The post The case for eval-driven CI/CD appeared first on Arize AI.
 
 We fine-tuned a small open model on a month of our own Alyx traces. It matched a frontier model on the job at a fraction of the cost. Here is the workflow and the CLI we built from it.
 The post Traces are the new oil. Here’s how we refined ours into a model that matches Sonnet at 1/30th the cost. appeared first on Arize AI.
-### How decision models cut the cost of LLM evaluation
-- date: Tue, 01 Dec 2026
-- link: https://arize.com/blog/decision-models-cut-llm-evaluation-costs/
-
-Decision models return a probability for each answer you define instead of generating text, so you only pay for input. Here's how they work as eval judges and how much they cut the cost of LLM evaluation.
-The post How decision models cut the cost of LLM evaluation appeared first on Arize AI.
-### 8 ways to reduce the cost of evals
-- date: Sat, 21 Nov 2026
-- link: https://arize.com/blog/reduce-the-cost-of-evals/
-
-Eval cost is mostly a design choice, not a fixed tax. This post has eight ways to cut what your evals cost, from code checks and sampling to cheaper judges and cascades.
-The post 8 ways to reduce the cost of evals appeared first on Arize AI.
-### Alyx gets better at doing things
-- date: Fri, 20 Nov 2026
-- link: https://arize.com/blog/alyx-gets-better-at-doing-things
-
-Investigate Signal issues, configure Managed Agents, create Decision Judges, and build dashboards with natural language.
-The post Alyx gets better at doing things appeared first on Arize AI.
 ## E2B
 Source: https://e2b.dev/rss.xml | Home: https://e2b.dev/blog
 
+### Firecracker vs. gVisor for AI Agent Sandboxes
+- date: Thu, 17 Dec 2026
+- link: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes
+
+Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.
+### How to Run Many Coding Agents in Parallel with E2B
+- date: Tue, 15 Dec 2026
+- link: https://e2b.dev/resources/how-to-run-many-coding-agents-in-parallel-with-e2b
+
+Run many coding agents in parallel by giving each task its own E2B sandbox from a prebuilt template, pacing starts to plan limits, and collecting each agent's git diff.
+### How Runtime Saved Months Building AI Agents for Payment Teams on E2B
+- date: Tue, 15 Dec 2026
+- link: https://e2b.dev/customers/runtime
+
+How Runtime runs AI agents for payment teams in isolated E2B Firecracker microVMs, going from first prototype to a production execution layer in one week.
 ### How 21st Starts Build Sandboxes in as Little as 0.2 Seconds with E2B
 - date: Tue, 08 Dec 2026
 - link: https://e2b.dev/customers/21st
@@ -105,77 +120,66 @@ An E2B sandbox can pause a coding agent and resume it with its filesystem, memor
 - link: https://e2b.dev/resources/introducing-sso-for-e2b-workspaces
 
 E2B workspace owners can now set up single sign-on (SSO) from the E2B console, so signing in runs through the identity provider your organization already uses.
-### How to Run AI-Generated Code Safely in an AI Agent Sandbox
-- date: Mon, 23 Nov 2026
-- link: https://e2b.dev/resources/run-ai-generated-code-safely
-
-Run AI-generated code safely in an AI agent sandbox. E2B gives each session its own microVM and kernel, no secrets, allowlisted egress, and a timeout.
-### How Artificial Analysis Puts Frontier Models to the Test with E2B
-- date: Tue, 10 Nov 2026
-- link: https://e2b.dev/customers/artificial-analysis
-
-How Artificial Analysis uses E2B to run agentic benchmarks on public and pre-release models, from zero to thousands of tasks in seconds.
-### NVIDIA Vera brings faster compute to E2B sandboxes
-- date: Mon, 09 Nov 2026
-- link: https://e2b.dev/resources/nvidia-vera-brings-faster-compute-to-e2b-sandboxes
-
-Faster compute and memory population, with capacity for 1,550 loaded sandboxes on one server. Here’s why Vera matters for E2B’s agent cloud.
 ## Browserbase
 Source: https://www.browserbase.com/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://www.browserbase.com/blog
 
-### How to Migrate from Airtop to Browserbase: Step-by-Step
-- date: 2026-12-12
-- link: https://browserbase.com/blog/how-to-migrate-from-airtop-to-browserbase
+### What Is WebMCP? How Websites Expose Tools to AI Agents
+- date: 2026-12-17
+- link: https://www.browserbase.com/blog/what-is-webmcp
 
 ### The Browser Blog
-- date: 2026-12-12
-- link: https://browserbase.com/blog/page/1/
+- date: 2026-12-17
+- link: https://www.browserbase.com/blog/page/1
 
 ### The Browser Blog
-- date: 2026-12-12
-- link: https://browserbase.com/blog/page/2/
+- date: 2026-12-17
+- link: https://www.browserbase.com/blog/page/2
 
 ### The Browser Blog
-- date: 2026-12-12
-- link: https://browserbase.com/blog/page/3/
+- date: 2026-12-17
+- link: https://www.browserbase.com/blog/page/3
 
 ### The Browser Blog
-- date: 2026-12-12
-- link: https://browserbase.com/blog/page/4/
+- date: 2026-12-17
+- link: https://www.browserbase.com/blog/page/4
 
 ### The Browser Blog
-- date: 2026-12-12
-- link: https://browserbase.com/blog/page/5/
+- date: 2026-12-17
+- link: https://www.browserbase.com/blog/page/5
 
 ## Modal
 Source: https://modal.com/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://modal.com/blog
+
+### How agent harnesses reduce political censorship in open-weight models
+- date: 2026-12-16
+- link: https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness
+
+### How Inductive runs fast, isolated FEP simulations at scale on Modal
+- date: 2026-12-16
+- link: https://modal.com/blog/inductive-fep-simulations-modal
+
+### Introducing the Modal for Life Sciences Grant Program
+- date: 2026-12-15
+- link: https://modal.com/blog/modal-for-life-sciences-grant-program
 
 ### Windows Sandboxes: a window into the software that powers the world
 - date: 2026-12-14
 - link: https://modal.com/blog/windows-sandboxes-available-beta
 
-### Any Image, Any GPU, One Command
-- date: 2026-12-10
-- link: https://modal.com/blog/any-image-any-gpu
+### Windows Sandboxes available in Beta
+- date: 2026-12-14
+- link: https://modal.com/changelog/windows-sandboxes-available-in-beta
 
-### Reprogramming kernels for Rubin
-- date: 2026-12-08
-- link: https://modal.com/blog/reprogramming-rubin
-
-### Powering 800B tokens of synthetic data generation in just 14 days with Modal
-- date: 2026-12-08
-- link: https://modal.com/blog/datology-synthetic-data-generation
-
-### How Kepler built a model factory on Modal to read every number in a firm
-- date: 2026-12-03
-- link: https://modal.com/blog/kepler-case-study
-
-### Introducing the Modal Cyber Defense Program
-- date: 2026-12-02
-- link: https://modal.com/blog/introducing-cyber-defense-program
+### The Best Defense is a Good Offense: Red Teaming Modal with AI Agents
+- date: 2026-12-11
+- link: https://modal.com/blog/the-best-defense-is-a-good-offense-red-teaming-modal-with-ai-agents
 
 ## Prime Intellect
 Source: https://www.primeintellect.ai/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://www.primeintellect.ai/blog
+
+### INTELLECT-4
+- date: 2026-12-18
+- link: https://www.primeintellect.ai/blog/intellect-4
 
 ### Wiring Global GPU Compute Into One Fabric
 - date: 2026-12-07
@@ -197,10 +201,6 @@ Source: https://www.primeintellect.ai/sitemap.xml (sitemap fallback; titles fetc
 - date: 2026-11-03
 - link: https://www.primeintellect.ai/blog/auditing-public-evaluations
 
-### Prime Mega MoE: Fast Fused MoE Kernels for Training
-- date: 2026-10-29
-- link: https://www.primeintellect.ai/blog/prime-mega-moe
-
 ## Comet / Opik
 Source: https://www.comet.com/blog/feed | Home: https://www.comet.com/blog
 
@@ -210,71 +210,75 @@ Source: https://www.comet.com/blog/feed | Home: https://www.comet.com/blog
 
 I&#8217;ve been spending time looking at how teams are actually using Claude Code, and one thing keeps coming up: most of the cost surprises aren&#8217;t coming from where people expect. The instinct is to look at conversation history — keep prompts tight, avoid long threads, or explore smaller models. That&#8217;s not wrong, but it&#8217;s often [&#8230;]
 The post Understanding Your Claude Code Spend: What&#8217;s Actually Driving the Cost appeared first on Comet.
-### How We Rebuilt Opik’s Storage Layer for Billions of Traces and Spans, Without Turning It Off
-- date: Thu, 10 Dec 2026
-- link: https://live-comet-marketing-site.pantheonsite.io/blog/hyperscale-trace-span-storage/
+### How to reduce false positives from an LLM judge on production traffic
+- date: Sun, 20 Dec 2026
+- link: https://live-comet-marketing-site.pantheonsite.io/blog/reduce-llm-judge-false-positives/
 
-Every time an AI agent calls a model, picks a tool or retrieves a document, Opik records it as a span. Spans roll up into traces, and traces are how teams debug, evaluate and improve their LLM applications. That data grows fast: the number of spans Opik stores each week on Comet&#8217;s cloud has grown [&#8230;]
-The post How We Rebuilt Opik&#8217;s Storage Layer for Billions of Traces and Spans, Without Turning It Off appeared first on Comet.
-### LLM-as-a-Judge: Check Your New Judge Before gpt-5-nano Retires
-- date: Mon, 07 Dec 2026
-- link: https://live-comet-marketing-site.pantheonsite.io/blog/pin-llm-judge-model/
+How to reduce LLM judge false positives on production traffic: give the judge your policy, then count false alarms and missed bad replies together.
+The post How to reduce false positives from an LLM judge on production traffic appeared first on Comet.
+### OpenAI Evals shut down: how to move your graders to Opik
+- date: Sun, 20 Dec 2026
+- link: https://live-comet-marketing-site.pantheonsite.io/blog/migrate-openai-evals-to-opik/
 
-gpt-5-nano shuts off Dec 11, 2026, and Opik's default LLM judge is now gpt-6-luna. Check a new judge against human labels before you trust its scores.
-The post LLM-as-a-Judge: Check Your New Judge Before gpt-5-nano Retires appeared first on Comet.
-### How to Evaluate and Improve an E-Commerce Shopping Assistant with Opik
-- date: Mon, 07 Dec 2026
-- link: https://live-comet-marketing-site.pantheonsite.io/blog/evaluate-ecommerce-shopping-agent-opik/
+OpenAI Evals shut down on November 30, 2026. Rebuild your graders in Opik, check the new LLM judge against labeled answers, and save a fresh baseline.
+The post OpenAI Evals shut down: how to move your graders to Opik appeared first on Comet.
+### Switching LLM models when your agent calls tools: Claude Sonnet 4.5 to 5.5, and Haiku 5.5
+- date: Fri, 18 Dec 2026
+- link: https://live-comet-marketing-site.pantheonsite.io/blog/switch-llm-models-tool-calling/
 
-A walkthrough of tracing, evaluating and improving an e-commerce shopping agent with Opik, using a demo built on 105,000 H&#038;M products. It covers retail-specific metrics, a measured noise floor, one-fix-per-experiment testing and prompt optimization with the Agent Optimizer.
-The post How to Evaluate and Improve an E-Commerce Shopping Assistant with Opik appeared first on Comet.
-### Small models, big tool catalogs
-- date: Mon, 07 Dec 2026
-- link: https://live-comet-marketing-site.pantheonsite.io/blog/small-models-big-tool-catalogs/
+Claude Sonnet 4.5 is retired. Compare Sonnet 5.5 and Haiku 5.5 on your agent's tool calls, with results from 155 runs per model and the code to run it.
+The post Switching LLM models when your agent calls tools: Claude Sonnet 4.5 to 5.5, and Haiku 5.5 appeared first on Comet.
+### GPT-4o and GPT-4.1 API retirement: what breaks when you switch to gpt-6-luna
+- date: Fri, 18 Dec 2026
+- link: https://live-comet-marketing-site.pantheonsite.io/blog/gpt-4o-retirement-what-breaks/
 
-How tool catalog size affects speed and accuracy on device, and what helps As more platforms ship MCP servers and harnesses mature, the number of tools an agent can call keeps growing. Developers often put a lot of work into evaluating individual tools, but they rarely measure how the catalog as a whole affects agent [&#8230;]
-The post Small models, big tool catalogs appeared first on Comet.
-### How to test OpenAI Agents SDK tool calls in TypeScript (CI + Opik)
-- date: Mon, 30 Nov 2026
-- link: https://live-comet-marketing-site.pantheonsite.io/blog/test-openai-agents-sdk-tool-calls-typescript/
+GPT-4o and GPT-4.1 leave the OpenAI API January 14, 2027. Which settings fail on gpt-6-luna, what changes in the answers, and how to test first.
+The post GPT-4o and GPT-4.1 API retirement: what breaks when you switch to gpt-6-luna appeared first on Comet.
+### Ensure Safe and Reliable LLM Responses with Opik Guardrails
+- date: Wed, 16 Dec 2026
+- link: https://live-comet-marketing-site.pantheonsite.io/blog/opik-guardrails/
 
-An OpenAI Agents SDK agent retried a failing refund tool in 40 of 40 runs. Test tool calls and arguments in TypeScript with CI and Opik.
-The post How to test OpenAI Agents SDK tool calls in TypeScript (CI + Opik) appeared first on Comet.
+Opik Guardrails checks LLM inputs and outputs for personal data, restricted topics and prompt injection in real time. See how it works and how it compares with Claude Haiku 5.5 on speed and accuracy.
+The post Ensure Safe and Reliable LLM Responses with Opik Guardrails appeared first on Comet.
 ## Databricks
 Source: https://www.databricks.com/rss.xml | Home: https://www.databricks.com/blog
 
-### How to implement data retention policies with Auto-TTL
-- date: Mon, 14 Dec 2026
-- link: https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl
+### Using Lakebase to make Lakebase more reliable
+- date: Fri, 18 Dec 2026
+- link: https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable
 
-Every table eventually needs a retention rule. Regulations such as the EU’s General...
-### Breaking the Telco AI Glass Ceilings: How AT&T Built Open Telco (OTel) 2.5 on Databricks
-- date: Mon, 14 Dec 2026
-- link: https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks
+Increasingly, code is written by factories of agents that run autonomously. When...
+### Accelerating Full-Text Search in the Lakehouse with Search Optimization
+- date: Fri, 18 Dec 2026
+- link: https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization
 
-Glass ceilings in telco AIMost telecommunications companies hit the same walls when...
-### Placer.ai goes real-time with Databricks
-- date: Sun, 13 Dec 2026
-- link: https://www.databricks.com/blog/placerai-goes-real-time-databricks
+We're excited to announce the general availability of Search Optimization. It speeds...
+### The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs
+- date: Fri, 18 Dec 2026
+- link: https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms
 
-Placer.ai helps retailers, commercial real estate firms and local governments understand...
-### How Traackr built AI-native creator marketing on Databricks
-- date: Fri, 11 Dec 2026
-- link: https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks
+Intelligence is eating software. Every day, we see developers migrate hard-coded...
+### How we swap the Paxos quorum behind every Lakebase Postgres commit
+- date: Thu, 17 Dec 2026
+- link: https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit
 
-Creator marketing has become one of the most data-intensive channels a brand runs...
-### Bosch and Databricks: Shaping the intelligent manufacturing value chain
-- date: Fri, 11 Dec 2026
-- link: https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain
+In Lakebase Postgres,&nbsp;high availability starts in storage. Every commit is written...
+### Beyond retrieval: Improving document reasoning with Databricks and NVIDIA
+- date: Thu, 17 Dec 2026
+- link: https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia
 
-Manufacturers have invested heavily in data platforms, AI, and governance to tackle...
-### Instructed-Retriever-2: frontier-quality search across enterprise data
-- date: Fri, 11 Dec 2026
-- link: https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data
+Much of an enterprise’s knowledge lives in unstructured documents, from financial...
+### Context is an enterprise-wide project, not a departmental one
+- date: Thu, 17 Dec 2026
+- link: https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one
 
-Today, we're introducing Instructed-Retriever-2, a single agentic search model built...
+At Data and AI Live, Databricks introduced the next generation of Genie, an always-on...
 ## Patronus AI
 Source: https://www.patronus.ai/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://www.patronus.ai/blog
+
+### Can an LLM Abliterate Another LLM by Editing Its Weights?
+- date: 2026-12-16
+- link: https://www.patronus.ai/blog/llm-abliteration-weight-space-programming
 
 ### Did the Agent Get the Memo?
 - date: 2026-12-10
@@ -295,10 +299,6 @@ Source: https://www.patronus.ai/sitemap.xml (sitemap fallback; titles fetched pe
 ### Announcing Our $50M Series B
 - date: 2026-11-30
 - link: https://www.patronus.ai/blog/announcing-our-50m-series-b
-
-### Few Word Do Trick: Open Models Cut the Filler
-- date: 2026-11-30
-- link: https://www.patronus.ai/blog/few-word-do-trick
 
 ## Humanloop
 Source: https://humanloop.com/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://humanloop.com/blog
@@ -357,29 +357,29 @@ Source: https://www.confident-ai.com/sitemap.xml (sitemap fallback; titles fetch
 ## Langfuse
 Source: https://langfuse.com/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://langfuse.com/blog
 
-### Operating Langfuse as an internal service
-- date: 2026-12-12
-- link: https://langfuse.com/blog/2026-10-22-operating-langfuse-as-an-internal-service
+### Create your own facets in Topics
+- date: 2026-12-21
+- link: https://langfuse.com/changelog/2026-12-17-topics-custom-facets
 
-### Provisioning and governing Langfuse across teams
-- date: 2026-12-12
-- link: https://langfuse.com/blog/2026-10-22-provisioning-and-governing-langfuse-across-teams
+### Langfuse launches AI Gateway
+- date: 2026-12-17
+- link: https://langfuse.com/blog/introducing-gateway
 
-### How Regulated Industries Get AI Agents into Production
-- date: 2026-12-12
-- link: https://langfuse.com/blog/2026-11-04-regulated-industries-ai-agents-production
+### Default evaluation model and batch evaluations via MCP
+- date: 2026-12-17
+- link: https://langfuse.com/changelog/2026-11-11-default-evaluation-model-and-batch-evaluation-via-mcp
 
-### Langfuse v4: Faster at Scale
-- date: 2026-12-12
-- link: https://langfuse.com/changelog/2026-08-17-langfuse-v4
+### Set request rate limits in the AI Gateway
+- date: 2026-12-16
+- link: https://langfuse.com/changelog/2026-12-16-ai-gateway-rate-limits
 
-### Langfuse trace evaluations beta
-- date: 2026-12-12
-- link: https://langfuse.com/changelog/2026-12-04-trace-evaluations-beta
+### Customize requests in AI Gateway virtual models
+- date: 2026-12-16
+- link: https://langfuse.com/changelog/2026-12-16-ai-gateway-virtual-model-overrides
 
-### Evaluate Individual Observations with LLM-as-a-Judge
-- date: 2026-12-11
-- link: https://langfuse.com/changelog/2026-02-13-observation-level-evals
+### What can a self-evolving agent learn from Langfuse traces?
+- date: 2026-12-15
+- link: https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces
 
 ## Daytona
 Source: https://www.daytona.io/rss.xml | Home: https://www.daytona.io/blog
@@ -407,30 +407,3 @@ Source: https://www.daytona.io/rss.xml | Home: https://www.daytona.io/blog
 ### Daytona runs the code, Notte runs the browser
 - date: Fri, 30 Oct 2026
 - link: https://www.daytona.io/dotfiles/daytona-runs-the-code-notte-runs-the-browser
-
-## Runloop
-Source: https://www.runloop.ai/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://www.runloop.ai/blog
-
-### Accrual Moves Coding Agents to the Cloud with Runloop
-- date: 2026-08-21
-- link: https://runloop.ai/blog/accrual-moves-coding-agents-to-the-cloud-with-runloop
-
-### Trust your agent with a credit card, with Runloop and Kernel
-- date: 2026-07-29
-- link: https://runloop.ai/blog/trust-your-agent-with-a-credit-card-with-runloop-and-kernel
-
-### ION Deploys AI Agents for Every Customer with Runloop
-- date: 2026-06-24
-- link: https://runloop.ai/blog/ion-case-study
-
-### Announcing: Transparent Proxy for Runloop Tunnels
-- date: 2026-06-24
-- link: https://runloop.ai/blog/release-transparent-proxy-for-tunnels
-
-### How Trajectory ran 10,000 concurrent devboxes on Runloop
-- date: 2026-06-24
-- link: https://runloop.ai/blog/runloop-trajectory-launch-partner-announcement
-
-### Axons: Distributed Event Streams for Agents at Scale
-- date: 2026-05-27
-- link: https://runloop.ai/blog/axon-release-part-1
