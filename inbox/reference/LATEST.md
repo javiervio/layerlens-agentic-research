@@ -1,10 +1,10 @@
-# Reference-sources harvest 2026-W51 (fetched 2026-12-14)
+# Reference-sources harvest 2026-W52 (fetched 2026-12-21)
 
 Recent posts from frontier-lab blogs and high-signal analysts, pulled from their feeds/sitemaps by a GitHub Actions runner (the cloud research sandbox cannot reach most of these directly). Read alongside inbox/arxiv/ and inbox/competitors/. Curated for signal, not volume; sources with no feed are listed for WebSearch coverage.
 
 ## Coverage this run
 - OpenAI: 6 posts via https://openai.com/blog/rss.xml
-- Google DeepMind: NO FEED OR SITEMAP FOUND (cover via WebSearch; home https://deepmind.google/discover/blog/)
+- Google DeepMind: 6 posts via https://deepmind.google/blog/rss.xml
 - Google Research: 6 posts via https://research.google/blog/rss/
 - Microsoft Research: 6 posts via https://www.microsoft.com/en-us/research/feed/
 - Hugging Face: 6 posts via https://huggingface.co/blog/feed.xml
@@ -18,69 +18,97 @@ Recent posts from frontier-lab blogs and high-signal analysts, pulled from their
 ## OpenAI
 Source: https://openai.com/blog/rss.xml | Home: https://openai.com/news/
 
-### OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
-- date: Mon, 14 Dec 2026
-- link: https://openai.com/index/norad-tracks-santa-2026
+### Staying in the loop: Measuring human oversight of agent-mediated AI research
+- date: Fri, 18 Dec 2026
+- link: https://openai.com/index/human-oversight-of-ai-research
 
-Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.
-### Meet Skydive
-- date: Mon, 14 Dec 2026
-- link: https://openai.com/index/meet-skydive
+OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
+### How we built Intelligent UI in ChatGPT
+- date: Fri, 18 Dec 2026
+- link: https://openai.com/index/how-we-built-intelligent-ui
 
-Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
-### Is insurance the answer?
-- date: Mon, 14 Dec 2026
-- link: https://openai.com/index/is-insurance-the-answer
+Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.
+### Introducing GPT-Live-1.2 with full-duplex video
+- date: Fri, 18 Dec 2026
+- link: https://openai.com/index/introducing-gpt-live-1-2
 
-Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
-### At CodeRabbit, a designer turns ideas into software with Codex
-- date: Mon, 14 Dec 2026
-- link: https://openai.com/business/customer-stories/coderabbit-design-production-codex
+GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.
+### How a small wealth firm puts ChatGPT, Codex, and dots to work
+- date: Fri, 18 Dec 2026
+- link: https://openai.com/business/customer-stories/abundance-wealth-counselors
 
-From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.
-### Introducing GPT‑6.3 Astra
+Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.
+### Qodo reviews code 1.5x as fast with 50% fewer tokens
+- date: Fri, 18 Dec 2026
+- link: https://openai.com/business/customer-stories/qodo
+
+GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.
+### Market beyond your means
+- date: Fri, 18 Dec 2026
+- link: https://openai.com/index/market-beyond-your-means
+
+Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
+## Google DeepMind
+Source: https://deepmind.google/blog/rss.xml | Home: https://deepmind.google/discover/blog/
+
+### Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1
+- date: Wed, 16 Dec 2026
+- link: https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
+
+### Advancing frontier cyber defense with Gemini Titanium
+- date: Wed, 16 Dec 2026
+- link: https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
+
+### Lyria 4: Evolving music generation into co-production
+- date: Tue, 15 Dec 2026
+- link: https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
+
+### How Gemini 4 is helping scientists accelerate their research
+- date: Tue, 15 Dec 2026
+- link: https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/
+
+### Gemini Decision 2: A frontier decision model
+- date: Tue, 15 Dec 2026
+- link: https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
+
+### Easing power grid congestion
 - date: Fri, 11 Dec 2026
-- link: https://openai.com/index/introducing-gpt-6-3-astra
+- link: https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
 
-We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
-### How Mozilla used GPT-6 Cyber to find 146 Firefox bugs
-- date: Fri, 11 Dec 2026
-- link: https://openai.com/business/customer-stories/mozilla-firefox-security
-
-Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.
+CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.
 ## Google Research
 Source: https://research.google/blog/rss/ | Home: https://research.google/blog/
 
+### Why Europe’s search data sharing mandate puts users’ privacy at risk
+- date: Fri, 18 Dec 2026
+- link: https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/
+
+Machine Intelligence
+### Mathematical proof discovery with Gemini
+- date: Fri, 18 Dec 2026
+- link: https://research.google/blog/mathematical-proof-discovery-with-gemini/
+
+Algorithms & Theory
+### Beyond the bottleneck: Rapid AI prototyping with Model Specializer
+- date: Fri, 18 Dec 2026
+- link: https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/
+
+Health & Bioscience
+### Building planetary resilience against disease outbreaks
+- date: Wed, 16 Dec 2026
+- link: https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/
+
+Earth AI
+### Google Research 2026: Asking bold questions, accelerating breakthroughs
+- date: Tue, 15 Dec 2026
+- link: https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/
+
+Algorithms & Theory
 ### 10 years: From a landmark paper to one million AI eye screenings
 - date: Fri, 11 Dec 2026
 - link: https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/
 
 Health & Bioscience
-### Global models, local rivers: our flood forecasting pilot with the WMO
-- date: Tue, 08 Dec 2026
-- link: https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/
-
-Climate & Sustainability
-### Commitment tuning: Training reasoning models without annotated rationales
-- date: Fri, 04 Dec 2026
-- link: https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/
-
-General Science
-### Introducing MedGemma 2: Our most capable open model for health AI developers
-- date: Thu, 03 Dec 2026
-- link: https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/
-
-Generative AI
-### Bringing climate risk into focus with GenFocal
-- date: Mon, 30 Nov 2026
-- link: https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/
-
-Climate & Sustainability
-### Verifiable Social Reasoning for LLM Assistants
-- date: Wed, 25 Nov 2026
-- link: https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/
-
-Generative AI
 ## Microsoft Research
 Source: https://www.microsoft.com/en-us/research/feed/ | Home: https://www.microsoft.com/en-us/research/blog/
 
@@ -123,60 +151,70 @@ The post Microsoft Research Focus – Edition #98 appeared first on Microsoft Re
 ## Hugging Face
 Source: https://huggingface.co/blog/feed.xml | Home: https://huggingface.co/blog
 
-### Programmatic Inference: Compiling Requests into Self-Verifying Programs
-- date: Mon, 14 Dec 2026
-- link: https://huggingface.co/blog/ibm-research/programmatic-inference
+### Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters
+- date: Fri, 18 Dec 2026
+- link: https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
 
-### Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?
-- date: Fri, 11 Dec 2026
-- link: https://huggingface.co/blog/training-swarms-part-2
+### The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level
+- date: Fri, 18 Dec 2026
+- link: https://huggingface.co/blog/qwen4-harness-adapters
 
-### Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets
-- date: Fri, 11 Dec 2026
-- link: https://huggingface.co/blog/hf-s3ream
+### Adding segmentation and text-free pointing to vLLM for Molmo 3
+- date: Thu, 17 Dec 2026
+- link: https://huggingface.co/blog/allenai/molmo3-vllm
 
-### The Open Data Behind Nemotron Models
-- date: Thu, 10 Dec 2026
-- link: https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
+### Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch
+- date: Thu, 17 Dec 2026
+- link: https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
 
-### Training the next Olmo with Google Cloud TPUs
-- date: Thu, 10 Dec 2026
-- link: https://huggingface.co/blog/allenai/google-cloud-neurips
+### Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness
+- date: Thu, 17 Dec 2026
+- link: https://huggingface.co/blog/mapping-evaluation-ecosystem
 
-### QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU
-- date: Thu, 10 Dec 2026
-- link: https://huggingface.co/blog/qvac/transcribepsy2
+### SmolSwarm: learning to collaborate through self-distillation
+- date: Thu, 17 Dec 2026
+- link: https://huggingface.co/blog/smolswarm
 
 ## Anthropic
 Source: https://www.anthropic.com/sitemap.xml (sitemap fallback) | Home: https://www.anthropic.com/news
 
-### Coding agents in the social sciences
-- date: 2026-12-14
-- link: https://www.anthropic.com/research/working-papers/2026-03
+### Expanding our safeguards on AI research
+- date: 2026-12-19
+- link: https://www.anthropic.com/news/expanding-safeguards-ai-research
 
-### Recursive Self-Improvement and the Pace of AI Progress
-- date: 2026-12-14
-- link: https://www.anthropic.com/research/working-papers/2026-04
+### Disrupting a deceptive recruitment operation
+- date: 2026-12-18
+- link: https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
 
-### Previewing the Model Hardware Standard
-- date: 2026-12-11
-- link: https://www.anthropic.com/news/model-hardware-standard-research-preview
+### How scientists use Claude
+- date: 2026-12-18
+- link: https://www.anthropic.com/research/how-researchers-use-claude
 
-### Updating the alignment and AI R&amp;D risk assessments from our August Risk Report
-- date: 2026-12-11
-- link: https://www.anthropic.com/news/risk-report-updates
+### Progress on FlashProve: New features and improved efficiency
+- date: 2026-12-18
+- link: https://www.anthropic.com/research/progress-on-flashprove
 
-### Understanding the acceleration in AI capabilities
-- date: 2026-12-10
-- link: https://www.anthropic.com/research/acceleration-in-ai-capabilities
+### Progress on provable inference for large language models
+- date: 2026-12-18
+- link: https://www.anthropic.com/research/provable-inference
 
-### Economic Scenarios for Transformative AI
-- date: 2026-12-10
-- link: https://www.anthropic.com/research/working-papers/2026-02
+### AI for Scientific Discovery: How Researchers Use Claude
+- date: 2026-12-18
+- link: https://www.anthropic.com/research/working-papers/2026-05
 
 ## Interconnects (Nathan Lambert)
 Source: https://www.interconnects.ai/feed | Home: https://www.interconnects.ai/
 
+### Anthropic’s guardrails against open science will rapidly increase AI risk
+- date: Sat, 19 Dec 2026
+- link: https://www.interconnects.ai/p/anthropics-guardrails-against-open
+
+Dear Anthropic: Knowledge in your hands isn&#8217;t safer than knowledge in ours. Safety is a problem you cannot solve on your own.
+### Can you trust Hugging Face downloads as a metric of success?
+- date: Tue, 15 Dec 2026
+- link: https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads
+
++ a constant acceleration in local model adoption across 2026.
 ### Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty
 - date: Mon, 14 Dec 2026
 - link: https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek
@@ -197,102 +235,96 @@ How human emotions, organizations, and contributions are under-appreciated by th
 - link: https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model
 
 Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.
-### My recent talks on the state of post-training & open models
-- date: Mon, 30 Nov 2026
-- link: https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post
-
-Some things I&#8217;ve spent a lot of time on in the last few months.
-### Open-source AI without Jensen
-- date: Sat, 14 Nov 2026
-- link: https://www.interconnects.ai/p/open-source-ai-without-jensen
-
-A decapitation. It&#8217;s time to rebuild.
 ## Simon Willison
 Source: https://simonwillison.net/atom/everything/ | Home: https://simonwillison.net/
 
-### shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
-- date: 2026-12-13
-- link: https://simonwillison.net/2026/Dec/13/shot-scraper-video/
+### The <datasette-lite> Web Component (Datasette Advent Day 20)
+- date: 2026-12-20
+- link: https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/
 
-shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
-Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal.
-shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syn
-### GPT-6.3 Astra is a beast at video creation and 3D modeling
-- date: 2026-12-13
-- link: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
+The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)
+Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.
+Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN.
+The new D
+### How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)
+- date: 2026-12-19
+- link: https://simonwillison.net/2026/Dec/19/datasette-io/
 
-It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.
-I'll share some of my own experiments and dig into how it achieved these results.
-2D animated AI mega-slop
-Matthew Berman shared his result for the prompt "Make the most AI-slop video you possibly can". I couldn't resist trying that exact prompt myself.
-I ran it using the ChatGPT iO
-### Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)
-- date: 2026-12-12
-- link: https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
+How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)
+A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub.
+ 
 
-Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)
-This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to "Sign in with Bluesky", or any other AT Protocol identity, to your Datasette instance.
-Unlike datasette-auth-github, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.
-Here's full document
-### datasette-auth-atproto 0.1
-- date: 2026-12-12
-- link: https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
 
-Release: datasette-auth-atproto 0.1
-        A new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.
-The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net) as the identity to kick off the sign in process.
-My favorite thing about sign in with Bluesky/AT Protocol though is 
-### Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)
-- date: 2026-12-11
-- link: https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
+    Tags: youtube, datasette, baked-data
+### Quoting Maciej Cegłowski
+- date: 2026-12-19
+- link: https://simonwillison.net/2026/Dec/19/maciej-ceglowski/
 
-Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)
-The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.
-The latest release of that plugin adds support for Datasette Agent, so you can get AI assistance constructing your GraphQL queries.
-This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative
-### GPT-6.3 Astra
-- date: 2026-12-11
-- link: https://simonwillison.net/2026/Dec/11/gpt-63-astra/
+There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.
+It was hard to argue across this code/text divide without sou
+### Search open data portals and import data into Datasette (Datasette Advent Day 18)
+- date: 2026-12-18
+- link: https://simonwillison.net/2026/Dec/18/search-open-data-portals/
 
-GPT-6.3 Astra
-Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one.
-OpenAI's self-reported benchmarks are strong:
+Search open data portals and import data into Datasette (Datasette Advent Day 18)
+Two new plugins for Datasette Advent today:
 
-On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.
+datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table
+datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports.
 
-Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max, but with this note about the cost:
+You can try them out directly in Datasette Lite in your browser.
+ 
 
-GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude
+
+    Tags: open-data, youtube, 
+### datasette-import-from-url 0.1a1
+- date: 2026-12-18
+- link: https://simonwillison.net/2026/Dec/18/datasette-import-from-url/
+
+Release: datasette-import-from-url 0.1a1
+        The other of the two new plugins demonstrated in today's advent video.
+    
+    
+        Tags: datasette
+### datasette-open-data-search 0.1a0
+- date: 2026-12-18
+- link: https://simonwillison.net/2026/Dec/18/datasette-open-data-search/
+
+Release: datasette-open-data-search 0.1a0
+        One of the two new plugins demonstrated in today's advent video.
+    
+    
+        Tags: datasette
 ## Latent Space
 Source: https://www.latent.space/feed | Home: https://www.latent.space/
 
-### [AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode
-- date: Sat, 12 Dec 2026
-- link: https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/
+### [AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod
+- date: Sat, 19 Dec 2026
+- link: https://latent.space/p/ainews-gpt-live-1-2/
 
-December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.
-### [AINews] TRACE Act tracks Open Weights Downloads
-- date: Sat, 12 Dec 2026
-- link: https://latent.space/p/ainews-template-substack-style-02ee96225573512b/
+December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.
+### The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology
+- date: Fri, 18 Dec 2026
+- link: https://latent.space/p/databricks-unity-ontology/
 
-December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.
-### Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special
-- date: Thu, 10 Dec 2026
-- link: https://latent.space/p/lovable/
+Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.
+### Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes
+- date: Fri, 18 Dec 2026
+- link: https://latent.space/p/atlassian/
 
-Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...
-### Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double
-- date: Thu, 10 Dec 2026
-- link: https://latent.space/p/decision-models-security/
+Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...
+### [AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads
+- date: Fri, 18 Dec 2026
+- link: https://latent.space/p/ainews-claude-conjectures/
 
-We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.
-### [AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews
-- date: Thu, 10 Dec 2026
-- link: https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/
+December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.
+### Top 5 AI Software Development Trends of 2026
+- date: Thu, 17 Dec 2026
+- link: https://latent.space/p/top-5-ai-dev-trends-2026/
 
-December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.
-### [AINews] Nano Banana 3: Editability is All You Need
-- date: Wed, 09 Dec 2026
-- link: https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/
+Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!
+### The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain
+- date: Thu, 17 Dec 2026
+- link: https://latent.space/p/langchain-agents/
 
-December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop
+Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...
