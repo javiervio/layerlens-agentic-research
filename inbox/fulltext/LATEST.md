@@ -4,7 +4,7 @@ Whole-body text of the top discovery candidates plus any inbox/manual_links.txt 
 
 - Verus-SpecGym: An Agentic Environment for Evaluating Specification Autoformalization (full text via ar5iv): https://arxiv.org/abs/2605.26457 -> inbox/fulltext/2605.26457.md
 - ARE: Scaling Up Agent Environments and Evaluations (full text via ar5iv): https://arxiv.org/abs/2509.17158 -> inbox/fulltext/2509.17158.md
+- TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents (full text via ar5iv): https://arxiv.org/abs/2612.28863 -> inbox/fulltext/2612.28863.md
 - AJ-Bench: Benchmarking Agent-as-a-Judge for Environment-Aware Evaluation (full text via ar5iv): https://arxiv.org/abs/2604.18240 -> inbox/fulltext/2604.18240.md
-- AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization (full text via ar5iv): https://arxiv.org/abs/2612.12533 -> inbox/fulltext/2612.12533.md
-- EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents (full text via ar5iv): https://arxiv.org/abs/2612.16826 -> inbox/fulltext/2612.16826.md
-- Harbor: A framework for evaluating and optimizing agents and models in container environments (full text via web): https://doi.org/10.5281/zenodo.20953922 -> inbox/fulltext/https___doi.org_10.5281_zenodo.20953922.md
+- CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication (full text via ar5iv): https://arxiv.org/abs/2612.19738 -> inbox/fulltext/2612.19738.md
+- SEAGym: An Evaluation Environment for Self-Evolving LLM Agents (full text via ar5iv): https://arxiv.org/abs/2606.17546 -> inbox/fulltext/2606.17546.md
