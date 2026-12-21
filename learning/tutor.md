@@ -258,3 +258,19 @@ Your running record of building fluency in agentic environments. The agent adds 
 **What you would look for in LayerLens** (you fill this):
 
 **Level**: pending.
+
+---
+
+## Findings have a shelf life, and it can be measured
+
+- **Plain explanation** (from the brief): A paper this week re-tested 50 published LLM findings against 20 newer models. Nearly half (44%) had simply stopped holding — the effect reported in the original paper no longer shows up on current models. Another third (34%) still showed up but weaker. Only 16% held unchanged, and 6% got stronger. The mean time from publication to "expiration" was about 14.7 months. Which findings survived wasn't random: every reasoning-related finding in the sample expired or weakened, while findings that held up or strengthened were almost all about preferences and judgment (a judge favoring its own output family, sycophancy) rather than raw capability.
+- **Example / counterexample**: a 2025 paper claiming "models reason poorly about X" may simply stop being true by late 2026 once newer models reason well enough about X — not because the original paper was wrong, but because the thing it measured moved. A 2025 finding that "judges favor their own model family" is far more likely to still hold, because that bias is a property of how judging works, not of any one model's current capability level. Counterexample/boundary: the paper's own selection of which 50 findings to track is itself a judgment call, not detailed in what was read — a differently-chosen sample of findings might show a different split.
+- **When it does not apply**: a finding about a fixed, non-model-dependent mechanism (a protocol design, a formal proof, a deterministic infrastructure architecture) has no obvious reason to expire the same way — the pattern is specifically about findings whose truth depends on a model's current capability level.
+- **This week's exercise**: PROTOCOL.md already mandates 30/90/180-day recheck windows for exactly this reason, and this knowledge base's oldest claims (C-0001 through C-0011) have passed their recheck dates with no dedicated recheck pass yet run — scheduled for the January 2027 monthly synthesis. Before that recheck happens: guess, in writing, which of this knowledge base's claims you'd expect to have "expired" already (a capability-dependent one) versus which you'd bet still hold (a bias/preference/judgment one, or an infrastructure/protocol one) — then check your guesses against what the recheck actually finds.
+- **Source status**: "The Shelf Life of LLM Findings" (arXiv:2612.14811) is abstract-only, read via the arXiv inbox this run. See `cards/shelf-life-of-llm-findings.md`.
+
+**Your explanation in your own words** (you fill this):
+
+**What you would look for in LayerLens** (you fill this):
+
+**Level**: pending.
