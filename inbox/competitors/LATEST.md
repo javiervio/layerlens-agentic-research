@@ -1,4 +1,4 @@
-# Competitor / team harvest 2026-W52 (fetched 2026-12-21)
+# Competitor / team harvest 2026-W53 (fetched 2026-12-28)
 
 Recent posts from competitor and reference-team blogs, pulled from their RSS/Atom feeds by a GitHub Actions runner (the cloud research sandbox cannot reach these directly). Read this alongside inbox/arxiv/. Sources with no feed are listed so you cover them via WebSearch and log the gap honestly.
 
@@ -90,6 +90,11 @@ The post Traces are the new oil. Here’s how we refined ours into a model that 
 ## E2B
 Source: https://e2b.dev/rss.xml | Home: https://e2b.dev/blog
 
+### How Japan's Frontier AI Lab Runs Model-Generated Code at Scale on E2B
+- date: Wed, 23 Dec 2026
+- link: https://e2b.dev/customers/sakana-ai
+
+How Sakana AI runs model-generated code for Sakana Chat and the Namazu API in isolated E2B Firecracker microVMs, scaling across web, iOS, Android, and API from day one.
 ### Firecracker vs. gVisor for AI Agent Sandboxes
 - date: Thu, 17 Dec 2026
 - link: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes
@@ -115,11 +120,6 @@ How 21st runs its Studio, AI generation, and publishing pipeline on E2B, with sa
 - link: https://e2b.dev/resources/which-sandbox-can-pause-and-resume-a-coding-agent
 
 An E2B sandbox can pause a coding agent and resume it with its filesystem, memory and running processes intact. Build a resumable Claude Code or Codex agent that costs nothing while it waits.
-### Introducing SSO for E2B Workspaces
-- date: Mon, 30 Nov 2026
-- link: https://e2b.dev/resources/introducing-sso-for-e2b-workspaces
-
-E2B workspace owners can now set up single sign-on (SSO) from the E2B console, so signing in runs through the identity provider your organization already uses.
 ## Browserbase
 Source: https://www.browserbase.com/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://www.browserbase.com/blog
 
@@ -150,13 +150,17 @@ Source: https://www.browserbase.com/sitemap.xml (sitemap fallback; titles fetche
 ## Modal
 Source: https://modal.com/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://modal.com/blog
 
+### Expanding Availability of RBAC, Audit Logs, SSO, and SCIM for Modal Workspaces
+- date: 2026-12-23
+- link: https://modal.com/blog/expanding-availability-of-rbac-audit-logs-sso-and-scim-for-modal-workspaces
+
+### Modal-Bench: measuring coding agent performance on production cloud workloads
+- date: 2026-12-21
+- link: https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads
+
 ### How agent harnesses reduce political censorship in open-weight models
 - date: 2026-12-16
 - link: https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness
-
-### How Inductive runs fast, isolated FEP simulations at scale on Modal
-- date: 2026-12-16
-- link: https://modal.com/blog/inductive-fep-simulations-modal
 
 ### Introducing the Modal for Life Sciences Grant Program
 - date: 2026-12-15
@@ -169,10 +173,6 @@ Source: https://modal.com/sitemap.xml (sitemap fallback; titles fetched per page
 ### Windows Sandboxes available in Beta
 - date: 2026-12-14
 - link: https://modal.com/changelog/windows-sandboxes-available-in-beta
-
-### The Best Defense is a Good Offense: Red Teaming Modal with AI Agents
-- date: 2026-12-11
-- link: https://modal.com/blog/the-best-defense-is-a-good-offense-red-teaming-modal-with-ai-agents
 
 ## Prime Intellect
 Source: https://www.primeintellect.ai/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://www.primeintellect.ai/blog
@@ -210,6 +210,12 @@ Source: https://www.comet.com/blog/feed | Home: https://www.comet.com/blog
 
 I&#8217;ve been spending time looking at how teams are actually using Claude Code, and one thing keeps coming up: most of the cost surprises aren&#8217;t coming from where people expect. The instinct is to look at conversation history — keep prompts tight, avoid long threads, or explore smaller models. That&#8217;s not wrong, but it&#8217;s often [&#8230;]
 The post Understanding Your Claude Code Spend: What&#8217;s Actually Driving the Cost appeared first on Comet.
+### How to move from PromptLayer to Opik
+- date: Tue, 22 Dec 2026
+- link: https://live-comet-marketing-site.pantheonsite.io/blog/migrate-promptlayer-to-opik/
+
+PromptLayer has announced it is shutting down. How to import your account export into Opik with one script, and what to change in your code so your application works again.
+The post How to move from PromptLayer to Opik appeared first on Comet.
 ### How to reduce false positives from an LLM judge on production traffic
 - date: Sun, 20 Dec 2026
 - link: https://live-comet-marketing-site.pantheonsite.io/blog/reduce-llm-judge-false-positives/
@@ -234,47 +240,45 @@ The post Switching LLM models when your agent calls tools: Claude Sonnet 4.5 to 
 
 GPT-4o and GPT-4.1 leave the OpenAI API January 14, 2027. Which settings fail on gpt-6-luna, what changes in the answers, and how to test first.
 The post GPT-4o and GPT-4.1 API retirement: what breaks when you switch to gpt-6-luna appeared first on Comet.
-### Ensure Safe and Reliable LLM Responses with Opik Guardrails
-- date: Wed, 16 Dec 2026
-- link: https://live-comet-marketing-site.pantheonsite.io/blog/opik-guardrails/
-
-Opik Guardrails checks LLM inputs and outputs for personal data, restricted topics and prompt injection in real time. See how it works and how it compares with Claude Haiku 5.5 on speed and accuracy.
-The post Ensure Safe and Reliable LLM Responses with Opik Guardrails appeared first on Comet.
 ## Databricks
 Source: https://www.databricks.com/rss.xml | Home: https://www.databricks.com/blog
 
+### Mind the gap between rocket ships and reality
+- date: Wed, 23 Dec 2026
+- link: https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality
+
+Mina Alaghband, Field Chief Customer Officer at Databricks, has spoken with dozens...
+### Insights Powered by Diagnostics
+- date: Mon, 21 Dec 2026
+- link: https://www.databricks.com/blog/insights-powered-diagnostics
+
+Microhuman.ai is working to make better use of diagnostic information already generated...
+### AI for insurance underwriting, built on your own data
+- date: Mon, 21 Dec 2026
+- link: https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data
+
+It's renewal planning week. The head of underwriting needs a straight answer: which...
+### Multi-AI on Databricks: the 2026 models and how to choose
+- date: Mon, 21 Dec 2026
+- link: https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose
+
+Multi-AI means using the best model for each job, regardless of which provider builds...
+### Production ML for the agentic era: 2026 in review
+- date: Mon, 21 Dec 2026
+- link: https://www.databricks.com/blog/production-ml-agentic-era-2026-review
+
+As frontier models become more capable and widely available, one of the most durable...
 ### Using Lakebase to make Lakebase more reliable
 - date: Fri, 18 Dec 2026
 - link: https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable
 
-Increasingly, code is written by factories of agents that run autonomously. When...
-### Accelerating Full-Text Search in the Lakehouse with Search Optimization
-- date: Fri, 18 Dec 2026
-- link: https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization
-
-We're excited to announce the general availability of Search Optimization. It speeds...
-### The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs
-- date: Fri, 18 Dec 2026
-- link: https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms
-
-Intelligence is eating software. Every day, we see developers migrate hard-coded...
-### How we swap the Paxos quorum behind every Lakebase Postgres commit
-- date: Thu, 17 Dec 2026
-- link: https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit
-
-In Lakebase Postgres,&nbsp;high availability starts in storage. Every commit is written...
-### Beyond retrieval: Improving document reasoning with Databricks and NVIDIA
-- date: Thu, 17 Dec 2026
-- link: https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia
-
-Much of an enterprise’s knowledge lives in unstructured documents, from financial...
-### Context is an enterprise-wide project, not a departmental one
-- date: Thu, 17 Dec 2026
-- link: https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one
-
-At Data and AI Live, Databricks introduced the next generation of Genie, an always-on...
+Increasingly, code is written by factories of autonomous agents. When shipping speeds...
 ## Patronus AI
 Source: https://www.patronus.ai/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://www.patronus.ai/blog
+
+### Language Steering Through Weight Editing
+- date: 2026-12-22
+- link: https://www.patronus.ai/blog/language-steering-weight-editing
 
 ### Can an LLM Abliterate Another LLM by Editing Its Weights?
 - date: 2026-12-16
@@ -295,10 +299,6 @@ Source: https://www.patronus.ai/sitemap.xml (sitemap fallback; titles fetched pe
 ### Announcing Our $17M Series A
 - date: 2026-11-30
 - link: https://www.patronus.ai/blog/announcing-our-17-million-series-a
-
-### Announcing Our $50M Series B
-- date: 2026-11-30
-- link: https://www.patronus.ai/blog/announcing-our-50m-series-b
 
 ## Humanloop
 Source: https://humanloop.com/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://humanloop.com/blog
@@ -357,29 +357,29 @@ Source: https://www.confident-ai.com/sitemap.xml (sitemap fallback; titles fetch
 ## Langfuse
 Source: https://langfuse.com/sitemap.xml (sitemap fallback; titles fetched per page) | Home: https://langfuse.com/blog
 
-### Create your own facets in Topics
-- date: 2026-12-21
-- link: https://langfuse.com/changelog/2026-12-17-topics-custom-facets
+### Group topics by label
+- date: 2026-12-23
+- link: https://langfuse.com/changelog/2026-12-22-topics-facet-labels
 
-### Langfuse launches AI Gateway
-- date: 2026-12-17
-- link: https://langfuse.com/blog/introducing-gateway
+### Guardrails for MCP tool calls
+- date: 2026-12-23
+- link: https://langfuse.com/changelog/2026-12-23-ai-gateway-mcp-guardrails
 
-### Default evaluation model and batch evaluations via MCP
-- date: 2026-12-17
-- link: https://langfuse.com/changelog/2026-11-11-default-evaluation-model-and-batch-evaluation-via-mcp
+### Explore overarching patterns with topic groups
+- date: 2026-12-23
+- link: https://langfuse.com/changelog/2026-12-23-topics-groups-stable-maps
 
-### Set request rate limits in the AI Gateway
-- date: 2026-12-16
-- link: https://langfuse.com/changelog/2026-12-16-ai-gateway-rate-limits
+### Manage Topics models and sampling across your organization
+- date: 2026-12-23
+- link: https://langfuse.com/changelog/2026-12-23-topics-organization-settings
 
-### Customize requests in AI Gateway virtual models
-- date: 2026-12-16
-- link: https://langfuse.com/changelog/2026-12-16-ai-gateway-virtual-model-overrides
+### Designing the Langfuse AI Gateway
+- date: 2026-12-22
+- link: https://langfuse.com/blog/2026-11-11-building-the-langfuse-ai-gateway
 
-### What can a self-evolving agent learn from Langfuse traces?
-- date: 2026-12-15
-- link: https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces
+### Langfuse November Update
+- date: 2026-12-22
+- link: https://langfuse.com/blog/2026-11-30-langfuse-november-update
 
 ## Daytona
 Source: https://www.daytona.io/rss.xml | Home: https://www.daytona.io/blog
