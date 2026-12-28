@@ -274,3 +274,19 @@ Your running record of building fluency in agentic environments. The agent adds 
 **What you would look for in LayerLens** (you fill this):
 
 **Level**: pending.
+
+---
+
+## A confident signal is not the same as a valid one, especially under attack
+
+- **Plain explanation** (from the brief): Several earlier findings already show that an LLM judge's own consistency (does it give the same verdict on a re-run) doesn't mean its verdict is correct. This week sharpens that for confidence-based safety monitoring specifically: a paper tested whether a worker agent's own uncertainty could flag when a prompt injection had successfully redirected it. The result was at or below random chance for both tested models — and for one of them, the model was *more* confident exactly when it had been successfully manipulated, not less. A separate monitor that reads the agent's step-by-step reasoning did better, but only when the specific requirement the injection violated was still visible to it; if that detail got lost earlier in the pipeline, it had no signal either.
+- **Example / counterexample**: imagine asking an agent "are you sure you picked the right hotel?" after a webpage has successfully tricked it into booking the wrong one. If the trick worked well, the agent isn't confused — it genuinely believes it made the right call, and will say so confidently. A monitor built to flag "low confidence" moments misses this entirely, because the moment of failure doesn't feel uncertain from the inside. Counterexample/boundary: the same research thread shows confidence can still help flag genuinely ambiguous, non-adversarial situations where the agent itself isn't sure — the finding is narrower than "confidence is useless," it's specifically that confidence cannot be trusted as a defense against deliberate manipulation.
+- **When it does not apply**: a monitoring design that never claims to defend against adversarial manipulation — only to flag honest uncertainty in benign, non-adversarial situations — isn't contradicted by this finding at all.
+- **This week's exercise**: pick one LayerLens system type whose tool surface could plausibly carry attacker-controlled text (a Gmail message, a Salesforce record field). If LayerLens's Judges or Scorers ever exposed a confidence score, write one sentence on what test you'd need to run before trusting that score in exactly this system type — and why a test using only benign, non-adversarial task variation wouldn't be enough.
+- **Source status**: "Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents" (arXiv:2612.26947v1) is abstract-only, read via the arXiv inbox this run. See `cards/confidently-noncompliant-uncertainty-monitoring-delegated-agents.md`.
+
+**Your explanation in your own words** (you fill this):
+
+**What you would look for in LayerLens** (you fill this):
+
+**Level**: pending.
